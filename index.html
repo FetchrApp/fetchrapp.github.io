@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fetchr — Video &amp; Audio Downloader</title>
+  <style>
+:root {
+  --bg: #0f0f13; --surface: #1a1a24; --card: #22222e; --border: #2e2e3e;
+  --primary: #7c3aed; --primary-l: #8b5cf6; --secondary: #06b6d4;
+  --text: #f1f0ff; --muted: #9490b5; --success: #10b981; --warning: #f59e0b;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+       background: var(--bg); color: var(--text); line-height: 1.6; min-height: 100vh; }
+nav { background: var(--surface); border-bottom: 1px solid var(--border); padding: 14px 24px;
+      display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+.brand { font-size: 1.25rem; font-weight: 800; color: var(--primary-l); text-decoration: none; }
+.nav-links { display: flex; gap: 16px; align-items: center; }
+.nav-links a { color: var(--muted); text-decoration: none; font-weight: 600; font-size: 0.92rem; }
+.nav-links a:hover, .nav-links a.active { color: var(--text); }
+.btn { display: inline-flex; align-items: center; gap: 8px; padding: 10px 20px; border-radius: 10px;
+       font-weight: 600; text-decoration: none; font-size: 0.92rem; border: none; cursor: pointer; }
+.btn-primary { background: var(--primary); color: #fff; }
+.btn-outline { background: transparent; color: var(--primary-l); border: 1px solid var(--primary-l); }
+.container { max-width: 1040px; margin: 0 auto; padding: 40px 20px; }
+.hero { text-align: center; padding: 48px 16px 32px; }
+.hero h1 { font-size: clamp(2rem, 5vw, 3.2rem); font-weight: 800; margin-bottom: 14px; }
+.hero p { color: var(--muted); max-width: 620px; margin: 0 auto 28px; font-size: 1.05rem; }
+.cta-row { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+.stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin: 36px 0; }
+.stat-card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 20px; text-align: center; }
+.stat-val { font-size: 2rem; font-weight: 800; color: var(--primary-l); }
+.stat-lbl { color: var(--muted); font-size: 0.82rem; text-transform: uppercase; letter-spacing: 1px; margin-top: 4px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin-top: 24px; }
+.card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 22px; }
+.card h3 { font-size: 1.05rem; margin-bottom: 8px; display: flex; align-items: center; justify-content: space-between; }
+.card p { color: var(--muted); font-size: 0.9rem; margin-bottom: 16px; }
+.badge { font-size: 0.72rem; padding: 3px 10px; border-radius: 20px; font-weight: 700; }
+.badge-active { background: rgba(16,185,129,.15); color: var(--success); }
+.badge-dev { background: rgba(245,158,11,.15); color: var(--warning); }
+footer { text-align: center; color: var(--muted); font-size: 0.85rem; padding: 28px 16px; border-top: 1px solid var(--border); margin-top: 48px; }
+</style>
+</head>
+<body>
+  <nav>
+    <a class="brand" href="index.html">Fetchr</a>
+    <div class="nav-links">
+      <a class="active" href="index.html">Home</a>
+      <a href="downloads.html">Downloads</a>
+      <a class="btn btn-primary" href="app/">Launch Web App</a>
+    </div>
+  </nav>
+  <main class="container">
+    <section class="hero">
+      <h1>Download &amp; Play Media Anywhere.</h1>
+      <p>Fast, clean, cross-platform video &amp; audio downloader and built-in media player for Android, Windows, and the Web.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="downloads.html">Download Fetchr v0.1.0</a>
+        <a class="btn btn-outline" href="app/">Open Web Version</a>
+      </div>
+    </section>
+
+    <section class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-val" id="statDownloads">0</div>
+        <div class="stat-lbl">Total Downloads</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-val" id="statUsers">0</div>
+        <div class="stat-lbl">Active Users</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-val">v0.1.0</div>
+        <div class="stat-lbl">Latest Release</div>
+      </div>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h3>Smart URL &amp; Playlists</h3>
+        <p>Paste any video or playlist link, pick your quality, or use 1-tap quick presets.</p>
+      </div>
+      <div class="card">
+        <h3>Queue &amp; Resume</h3>
+        <p>Pause, resume, retry, and manage concurrent downloads with full progress tracking.</p>
+      </div>
+      <div class="card">
+        <h3>Built-in Player &amp; Library</h3>
+        <p>Browse downloaded videos and audio tracks, and play them directly inside Fetchr.</p>
+      </div>
+    </section>
+  </main>
+  <footer>Fetchr &copy; 2026 &mdash; https://fetchrapp.github.io</footer>
+</body>
+</html>
