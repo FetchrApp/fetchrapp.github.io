@@ -1,0 +1,24 @@
+[
+  {
+    "id": "f61ceb58-1d36-4b56-b5f4-3da5b86f63e6",
+    "title": "Coveron Revenue Share",
+    "description": "Coveron offers best value identity theft and scam protection with dedicated support and up to $2M in insurance.",
+    "image_url": "https://ic.nordcdn.com/v1/fr_auto/https://sb.nordcdn.com/transform/b0cadd09-5e00-4a3f-8417-c8aeb79edd92/coveron-homepage-clear-guidance?X-Nord-Credential=T4PcHqfACi8Naxvulzf4IE8XT4oypRTi0blOOGwbK2A8L4fcPw52k3qkvbkYH&X-Nord-Signature=w%2FxtXcNaRoDJaJ3S2LWQoLFMWfFrRswYNhLbedV1VyM%3D",
+    "click_url": "https://go.coveron.net/aff_c?offer_id=1025&aff_id=134491&aff_sub=fetchr",
+    "html_content": "",
+    "type": "popup",
+    "platform": "all",
+    "priority": 8
+  },
+  {
+    "id": "28225b4e-0f05-4731-adfb-c006b089bc8f",
+    "title": "NordVPN Threat Protection",
+    "description": "Protect your privacy and stream anywhere with NordVPN.",
+    "image_url": "",
+    "click_url": "https://go.nordvpn.net/aff_c?offer_id=725&aff_id=134491&aff_sub=fetchr",
+    "html_content": "<h3>NordVPN Threat Protection</h3><p>Protect your privacy and stream anywhere with NordVPN.</p><a href=\"https://go.nordvpn.net/aff_c?offer_id=725&amp;aff_id=134491&amp;aff_sub=fetchr\">Get Offer</a>",
+    "type": "banner",
+    "platform": "all",
+    "priority": 8
+  }
+]
