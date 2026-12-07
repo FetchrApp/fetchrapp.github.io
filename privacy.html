@@ -3,151 +3,61 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#7c3aed">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%237c3aed'/%3E%3Cpath d='M36 12L18 36h13l-3 16 18-24H33z' fill='%23ffffff'/%3E%3C/svg%3E">
   <title>Privacy Policy — Fetchr</title>
-  <meta name="description" content="Privacy Policy for Fetchr (https://fetchrapp.github.io/).">
-  <meta name="keywords" content="Fetchr, Privacy Policy">
-  <meta name="robots" content="index, follow">
+  <meta name="description" content="Privacy Policy for Fetchr (https://fetchrapp.github.io/). Read our official policy and contact information.">
+  <meta name="keywords" content="Fetchr, Privacy Policy, legal">
+  <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://fetchrapp.github.io/privacy.html">
+  <meta property="og:site_name" content="Fetchr">
   <meta property="og:title" content="Privacy Policy — Fetchr">
-  <meta property="og:description" content="Privacy Policy for Fetchr (https://fetchrapp.github.io/).">
+  <meta property="og:description" content="Privacy Policy for Fetchr (https://fetchrapp.github.io/). Read our official policy and contact information.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://fetchrapp.github.io/privacy.html">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Privacy Policy — Fetchr">
-  <meta name="twitter:description" content="Privacy Policy for Fetchr (https://fetchrapp.github.io/).">
-  <style>
-:root {
-  --bg: #0f0f13; --surface: #1a1a24; --card: #22222e; --border: #2e2e3e;
-  --primary: #7c3aed; --primary-l: #8b5cf6; --secondary: #06b6d4;
-  --text: #f1f0ff; --muted: #9490b5; --success: #10b981; --warning: #f59e0b;
-}
-* { box-sizing: border-box; margin: 0; padding: 0; }
-body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-       background: var(--bg); color: var(--text); line-height: 1.6; min-height: 100vh; }
-nav { background: var(--surface); border-bottom: 1px solid var(--border); padding: 14px 24px;
-      display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
-.brand { font-size: 1.25rem; font-weight: 800; color: var(--primary-l); text-decoration: none; }
-.nav-links { display: flex; gap: 16px; align-items: center; }
-.nav-links a { color: var(--muted); text-decoration: none; font-weight: 600; font-size: 0.92rem; }
-.nav-links a:hover, .nav-links a.active { color: var(--text); }
-.btn { display: inline-flex; align-items: center; gap: 8px; padding: 10px 20px; border-radius: 10px;
-       font-weight: 600; text-decoration: none; font-size: 0.92rem; border: none; cursor: pointer; }
-.btn-primary { background: var(--primary); color: #fff; }
-.btn-primary:hover { filter: brightness(1.1); }
-.btn-outline { background: transparent; color: var(--primary-l); border: 1px solid var(--primary-l); }
-.btn-outline:hover { background: rgba(124,58,237,.12); }
-.container { max-width: 1100px; margin: 0 auto; padding: 32px 20px; }
-.hero { text-align: center; padding: 56px 16px 32px; }
-.hero h1 { font-size: clamp(2rem, 6vw, 3.5rem); font-weight: 800; margin-bottom: 14px; letter-spacing: -0.5px; }
-.hero p { color: var(--muted); max-width: 640px; margin: 0 auto 26px; font-size: 1.08rem; line-height: 1.7; }
-.cta-row { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
-.stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; margin: 34px 0; }
-.stat-card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 20px; text-align: center; }
-.stat-val { font-size: 2rem; font-weight: 800; color: var(--primary-l); }
-.stat-lbl { color: var(--muted); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 1px; margin-top: 4px; }
-.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; margin-top: 20px; }
-.card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 18px; }
-.card h3 { font-size: 1.05rem; margin: 0 0 6px 0; font-weight: 700; }
-.card p { color: var(--muted); font-size: 0.9rem; margin-bottom: 14px; line-height: 1.6; }
-.badge { font-size: 0.68rem; padding: 3px 10px; border-radius: 20px; font-weight: 700; letter-spacing: 0.3px; }
-.badge-active { background: rgba(16,185,129,.15); color: var(--success); }
-.badge-dev { background: rgba(245,158,11,.15); color: var(--warning); }
-
-/* Software page specifics */
-.sw-toolbar { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin: 18px 0 10px; }
-.sw-input { flex: 1; min-width: 220px; background: var(--card); border: 1px solid var(--border); color: var(--text);
-            border-radius: 10px; padding: 10px 14px; font-size: 0.92rem; outline: none; }
-.sw-input:focus { border-color: var(--primary-l); }
-.sw-select { background: var(--card); border: 1px solid var(--border); color: var(--text);
-             border-radius: 10px; padding: 10px 12px; font-size: 0.88rem; outline: none; }
-.sw-select:focus { border-color: var(--primary-l); }
-.chip-row { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; }
-.sw-chip { padding: 6px 14px; border-radius: 20px; font-size: 0.82rem; font-weight: 600; cursor: pointer;
-           border: 1px solid var(--border); background: transparent; color: var(--muted); }
-.sw-chip.active, .sw-chip:hover { background: var(--primary); color: #fff; border-color: var(--primary); }
-.sw-stats { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 16px; }
-.sw-stat { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 10px 14px; min-width: 130px; }
-.sw-stat .v { font-size: 1.3rem; font-weight: 800; color: var(--primary-l); }
-.sw-stat .l { font-size: 0.72rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.6px; }
-.ad-slot { background: var(--surface); border: 1px solid rgba(124,58,237,.35); border-radius: 14px;
-           padding: 14px 18px; margin: 18px 0; display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
-.ad-pill { font-size: 0.68rem; font-weight: 700; color: var(--primary-l); background: rgba(124,58,237,.18);
-           padding: 2px 7px; border-radius: 4px; text-transform: uppercase; }
-.sw-meta { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 10px; }
-.sw-tag { font-size: 0.7rem; padding: 2px 8px; border-radius: 6px; background: rgba(255,255,255,.07); color: var(--muted); }
-.sw-img { width: 72px; height: 72px; border-radius: 12px; object-fit: cover; flex-shrink: 0; background: var(--bg); }
-.sw-img-empty { width: 72px; height: 72px; border-radius: 12px; background: var(--surface); flex-shrink: 0;
-                display: grid; place-items: center; font-weight: 700; color: var(--muted); font-size: 1.25rem; }
-.sw-details { margin-top: 12px; border-top: 1px solid var(--border); padding-top: 10px; display: none; }
-.sw-details.open { display: block; }
-.sw-row { margin: 6px 0; font-size: 0.86rem; color: var(--text); }
-.sw-row b { color: var(--primary-l); }
-.sw-pros { color: var(--success); }
-.sw-cons { color: var(--warning); }
-.toggle-details { background: transparent; border: 1px solid var(--border); color: var(--text); border-radius: 8px;
-                  padding: 6px 12px; font-size: 0.8rem; cursor: pointer; margin-top: 8px; }
-.toggle-details:hover { background: rgba(124,58,237,.12); }
-
-.clickable-card { cursor: pointer; transition: border-color .15s, box-shadow .15s, transform .1s; }
-.clickable-card:hover { border-color: var(--primary-l); box-shadow: 0 4px 14px rgba(124,58,237,.14); transform: translateY(-2px); }
-.clickable-card:active { transform: translateY(0); }
-
-/* Links */
-a { color: var(--primary-l); text-decoration: none; }
-a:hover { text-decoration: underline; color: var(--primary); }
-a:hover { text-decoration: underline; color: var(--primary); }
-.sw-dir-header { text-align: center; margin-bottom: 10px; }
-.sw-dir-header h1 { font-size: 2rem; margin-bottom: 6px; }
-.sw-dir-header p { color: var(--muted); margin-bottom: 0; max-width: 700px; margin-left: auto; margin-right: auto; line-height: 1.6; }
-.card a { overflow-wrap: break-word; word-break: break-all; max-width: 100%; display: inline-block; }
-
-footer { background: var(--surface); border-top: 1px solid var(--border); margin-top: 56px; padding: 36px 20px 28px; color: var(--muted); font-size: 0.86rem; }
-.footer-inner { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px; text-align: left; }
-.footer-col h4 { color: var(--text); font-size: 0.92rem; margin-bottom: 10px; font-weight: 700; }
-.footer-links { display: flex; flex-direction: column; gap: 7px; }
-.footer-links a { color: var(--muted); font-size: 0.85rem; }
-.footer-links a:hover { color: var(--text); text-decoration: none; }
-.social-row { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 8px; }
-.social-btn { display: inline-flex; align-items: center; gap: 6px; padding: 7px 12px; border-radius: 9px;
-              background: var(--card); border: 1px solid var(--border); color: var(--text); font-size: 0.8rem;
-              font-weight: 600; text-decoration: none; transition: border-color .15s, background .15s; }
-.social-btn:hover { border-color: var(--primary-l); background: rgba(124,58,237,.16); text-decoration: none; color: #fff; }
-.footer-bottom { max-width: 1100px; margin: 24px auto 0; padding-top: 16px; border-top: 1px solid var(--border);
-                 display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; font-size: 0.8rem; }
-.share-btn { background: transparent; border: 1px solid var(--border); color: var(--muted); border-radius: 8px;
-             padding: 6px 10px; font-size: 0.78rem; cursor: pointer; }
-.share-btn:hover { border-color: var(--primary-l); color: var(--text); }
-.back-top { position: fixed; bottom: 22px; right: 22px; background: var(--primary); color: #fff; border: none;
-            border-radius: 999px; width: 42px; height: 42px; font-size: 1.1rem; cursor: pointer; display: none;
-            box-shadow: 0 6px 18px rgba(0,0,0,.35); z-index: 40; }
-.legal-card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 28px; line-height: 1.8; }
-.legal-card h1 { font-size: 1.85rem; margin-bottom: 12px; }
-.legal-card p { color: var(--muted); white-space: pre-line; margin-bottom: 14px; }
-</style>
+  <meta name="twitter:description" content="Privacy Policy for Fetchr (https://fetchrapp.github.io/). Read our official policy and contact information.">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://fetchrapp.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Privacy Policy", "item": "https://fetchrapp.github.io/privacy.html"}]}</script>
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/site.js" defer></script>
 </head>
 <body>
-  <nav>
-    <a class="brand" href="index.html">Fetchr</a>
-    <div class="nav-links">
+  <nav class="topnav" aria-label="Primary Navigation">
+    <a class="brand" href="index.html">⚡ Fetchr</a>
+    <div class="nav-links" id="navLinks">
       <a href="index.html">Home</a>
       <a href="downloads.html">Downloads</a>
       <a href="software.html">Software &amp; Apps</a>
-<a class="btn btn-primary" href="app/">Launch Web App</a>
+      <a href="articles.html">Guides</a>
+      <a class="btn btn-primary btn-sm" href="app/">Launch Web App</a>
+    </div>
+    <div class="nav-right">
+      <a class="icon-btn" href="software.html" title="Search directory" aria-label="Search Software Directory">🔍</a>
+      <button type="button" class="icon-btn" id="themeToggleBtn" onclick="toggleTheme()" title="Toggle light/dark theme" aria-label="Toggle theme">☀</button>
+      <button type="button" class="nav-toggle" aria-label="Toggle Menu" onclick="toggleMobileNav()">☰</button>
     </div>
   </nav>
   <main class="container">
-    <div class="legal-card">
+    <div class="breadcrumbs"><a href="index.html">Home</a> <span>›</span> <span>Privacy Policy</span></div>
+    <article class="legal-card">
       <h1>Privacy Policy</h1>
-      <p>Fetchr values your privacy. Our desktop and Android applications run locally on your device and do not collect personal browsing history. Our website uses minimal analytics and third-party affiliate/ad links where disclosed. Contact us anytime if you have privacy questions.</p>
-      <a class="btn btn-outline" href="index.html">← Back to Home</a>
-    </div>
+      <div style="font-size:0.8rem;color:var(--muted);">Last updated: December 07, 2026</div>
+      <div class="legal-body">Fetchr values your privacy. Our desktop and Android applications run locally on your device and do not collect personal browsing history. Our website uses minimal analytics and third-party affiliate/ad links where disclosed. Contact us anytime if you have privacy questions.</div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;">
+        <a class="btn btn-outline" href="index.html">← Back to Home</a>
+        <a class="btn btn-ghost" href="software.html">Browse Software Directory</a>
+        <a class="btn btn-ghost" href="articles.html">Comparison Guides</a>
+      </div>
+    </article>
   </main>
+  <button class="back-top" id="backTopBtn" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="Back to top" aria-label="Back to top">↑</button>
   <footer>
     <div class="footer-inner">
       <div class="footer-col">
         <h4>Fetchr</h4>
-        <p>Free, open-source video &amp; audio downloader plus a curated directory of verified software &amp; app alternatives.</p>
-        <div class="social-row"><a class="social-btn" href="https://github.com/FetchrApp" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+        <p>Free, open-source video &amp; audio downloader plus a curated directory of verified software &amp; comparison guides.</p>
+        <div class="social-row"><a class="social-btn" href="https://github.com/FetchrApp" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14 0 1.55-.01 2.8-.01 3.18 0 .31.21.66.79.55A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg><span>GitHub</span></a></div>
       </div>
       <div class="footer-col">
         <h4>Explore</h4>
@@ -155,6 +65,8 @@ footer { background: var(--surface); border-top: 1px solid var(--border); margin
           <a href="index.html">Home</a>
           <a href="downloads.html">Downloads</a>
           <a href="software.html">Software &amp; Apps Directory</a>
+          <a href="articles.html">Comparison Guides</a>
+          <a href="sitemap.xml">XML Sitemap</a>
         </div>
       </div>
       <div class="footer-col">
@@ -168,7 +80,7 @@ footer { background: var(--surface); border-top: 1px solid var(--border); margin
     </div>
     <div class="footer-bottom">
       <span>&copy; 2026 Fetchr &mdash; https://fetchrapp.github.io/</span>
-      <span>Built for fast, safe downloads &amp; verified software discovery</span>
+      <span>Fast, safe downloads &amp; verified software discovery</span>
     </div>
   </footer>
 </body>

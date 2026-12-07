@@ -1,9 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://fetchrapp.github.io/</loc><lastmod>2026-12-05</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://fetchrapp.github.io/downloads.html</loc><lastmod>2026-12-05</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://fetchrapp.github.io/software.html</loc><lastmod>2026-12-05</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://fetchrapp.github.io/privacy.html</loc><lastmod>2026-12-05</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://fetchrapp.github.io/terms.html</loc><lastmod>2026-12-05</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://fetchrapp.github.io/dmca.html</loc><lastmod>2026-12-05</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://fetchrapp.github.io/</loc><lastmod>2026-12-07</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://fetchrapp.github.io/downloads.html</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://fetchrapp.github.io/software.html</loc><lastmod>2026-12-07</lastmod><changefreq>daily</changefreq><priority>0.95</priority></url>
+  <url><loc>https://fetchrapp.github.io/articles.html</loc><lastmod>2026-12-07</lastmod><changefreq>daily</changefreq><priority>0.95</priority></url>
+  <url><loc>https://fetchrapp.github.io/privacy.html</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://fetchrapp.github.io/terms.html</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://fetchrapp.github.io/dmca.html</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://fetchrapp.github.io/articles/the-5-best-new-android-apps-you-need-to-try-in-2026.html</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://fetchrapp.github.io/articles/best-antivirus-software-2026-top-5-tested-compared.html</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://fetchrapp.github.io/software/cursor.html</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://fetchrapp.github.io/software/windsurfapi.html</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://fetchrapp.github.io/software/updated-zbrush.html</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://fetchrapp.github.io/software/cinema-4d.html</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://fetchrapp.github.io/software/autodesk-3ds-max.html</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://fetchrapp.github.io/software/autodesk-maya.html</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://fetchrapp.github.io/software/blender.html</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://fetchrapp.github.io/software/audacity.html</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
 </urlset>

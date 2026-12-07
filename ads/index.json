@@ -26,5 +26,33 @@
     "priority": 8,
     "impressions": 1,
     "clicks": 0
+  },
+  {
+    "id": "67eee958-e3f7-4348-9b8f-1245aec7e6ea",
+    "title": "NordVPN",
+    "description": "Protect your privacy and stream anywhere with NordVPN.",
+    "type": "banner",
+    "platform": "all",
+    "image_url": "",
+    "click_url": "https://go.nordvpn.net/aff_c?offer_id=15&aff_id=134491&aff_sub=fetchr",
+    "html_content": "<h3>NordVPN</h3><p>Protect your privacy and stream anywhere with NordVPN.</p><a href=\"https://go.nordvpn.net/aff_c?offer_id=15&amp;aff_id=134491&amp;aff_sub=fetchr\">Get Offer</a>",
+    "status": "active",
+    "priority": 8,
+    "impressions": 0,
+    "clicks": 0
+  },
+  {
+    "id": "03bc23e6-22bd-4892-8958-e66b1f0175b9",
+    "title": "NordVPN Threat Protection",
+    "description": "Protect your privacy and stream anywhere with NordVPN.",
+    "type": "popup",
+    "platform": "all",
+    "image_url": "",
+    "click_url": "https://go.nordvpn.net/aff_c?offer_id=725&aff_id=134491&aff_sub=fetchr",
+    "html_content": "<h3>NordVPN Threat Protection</h3><p>Protect your privacy and stream anywhere with NordVPN.</p><a href=\"https://go.nordvpn.net/aff_c?offer_id=725&amp;aff_id=134491&amp;aff_sub=fetchr\">Get Offer</a>",
+    "status": "active",
+    "priority": 8,
+    "impressions": 0,
+    "clicks": 0
   }
 ]
