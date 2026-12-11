@@ -54,5 +54,19 @@
     "priority": 8,
     "impressions": 0,
     "clicks": 0
+  },
+  {
+    "id": "d6e0f3b8-81ff-4743-b4ae-b202b8cac6d4",
+    "title": "Notta AI",
+    "description": "",
+    "type": "inline",
+    "platform": "web",
+    "image_url": "",
+    "click_url": "",
+    "html_content": "<!-- admitad.banner: t7qtq28tpxa4d1918890f50bb56640 Notta AI WW -->\n<a target=\"_blank\" rel=\"nofollow\" href=\"https://ypetp.com/g/t7qtq28tpxa4d1918890f50bb56640/?i=4\"><img width=\"336\" height=\"280\" border=\"0\" src=\"https://ad.admitad.com/b/t7qtq28tpxa4d1918890f50bb56640/\" alt=\"Notta AI WW\"/></a>\n<!-- /admitad.banner -->",
+    "status": "active",
+    "priority": 5,
+    "impressions": 0,
+    "clicks": 0
   }
 ]
