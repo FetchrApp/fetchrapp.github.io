@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#7c3aed">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%237c3aed'/%3E%3Cpath d='M36 12L18 36h13l-3 16 18-24H33z' fill='%23ffffff'/%3E%3C/svg%3E">
+  <link rel="alternate" type="application/rss+xml" title="Fetchr Guides RSS" href="https://fetchrapp.github.io/feed.xml">
+  <title>Back Up Android Phone Locally Without Cloud: 4 Tools | Fetchr</title>
+  <meta name="description" content="Compare Syncthing, ADB, LocalSend, and KDE Connect to back up an Android phone locally without cloud storage. Learn workflows and trade-offs.">
+  <meta name="keywords" content="android backup, local backup, without cloud, syncthing, adb, localsend, kde connect, android file transfer, offline backup">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://fetchrapp.github.io/articles/how-to-back-up-your-android-phone-locally-without-using-cloud-storage-4-tools-compared.html">
+  <meta property="og:site_name" content="Fetchr">
+  <meta property="og:title" content="Back Up Android Phone Locally Without Cloud: 4 Tools | Fetchr">
+  <meta property="og:description" content="Compare Syncthing, ADB, LocalSend, and KDE Connect to back up an Android phone locally without cloud storage. Learn workflows and trade-offs.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://fetchrapp.github.io/articles/how-to-back-up-your-android-phone-locally-without-using-cloud-storage-4-tools-compared.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Back Up Android Phone Locally Without Cloud: 4 Tools | Fetchr">
+  <meta name="twitter:description" content="Compare Syncthing, ADB, LocalSend, and KDE Connect to back up an Android phone locally without cloud storage. Learn workflows and trade-offs.">
+  <meta name="author" content="Fetchr Editorial">
+  <meta property="article:published_time" content="2026-12-14T10:48:21Z">
+  <meta property="article:modified_time" content="2026-12-14T10:49:53Z">
+  <meta property="og:image" content="https://fetchrapp.github.io/assets/covers/how-to-back-up-your-android-phone-locally-without-using-cloud-storage-4-tools-compared.png">
+  <meta property="og:image:secure_url" content="https://fetchrapp.github.io/assets/covers/how-to-back-up-your-android-phone-locally-without-using-cloud-storage-4-tools-compared.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Back Up Android Phone Locally Without Cloud: 4 Tools | Fetchr">
+  <meta name="twitter:image" content="https://fetchrapp.github.io/assets/covers/how-to-back-up-your-android-phone-locally-without-using-cloud-storage-4-tools-compared.png">
+  <meta name="twitter:image:alt" content="Back Up Android Phone Locally Without Cloud: 4 Tools | Fetchr">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How to Back Up Your Android Phone Locally Without Using Cloud Storage: 4 Tools Compared", "description": "Compare Syncthing, ADB, LocalSend, and KDE Connect to back up an Android phone locally without cloud storage. Learn workflows and trade-offs.", "image": "https://fetchrapp.github.io/assets/covers/how-to-back-up-your-android-phone-locally-without-using-cloud-storage-4-tools-compared.png", "author": {"@type": "Person", "name": "Fetchr Editorial"}, "publisher": {"@type": "Organization", "name": "Fetchr", "url": "https://fetchrapp.github.io/"}, "datePublished": "2026-12-14T10:48:21Z", "dateModified": "2026-12-14T10:49:53Z", "mainEntityOfPage": "https://fetchrapp.github.io/articles/how-to-back-up-your-android-phone-locally-without-using-cloud-storage-4-tools-compared.html"}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "How to Back Up Your Android Phone Locally Without Using Cloud Storage: 4 Tools Compared", "numberOfItems": 4, "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Syncthing", "url": "https://syncthing.net/"}, {"@type": "ListItem", "position": 2, "name": "LocalSend", "url": "https://localsend.org/"}, {"@type": "ListItem", "position": 3, "name": "KDE Connect", "url": "https://kdeconnect.kde.org"}, {"@type": "ListItem", "position": 4, "name": "ADB", "url": "https://developer.android.com/tools/adb"}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://fetchrapp.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://fetchrapp.github.io/articles.html"}, {"@type": "ListItem", "position": 3, "name": "How to Back Up Your Android Phone Locally Without Using Cloud Storage: 4 Tools Compared", "item": "https://fetchrapp.github.io/articles/how-to-back-up-your-android-phone-locally-without-using-cloud-storage-4-tools-compared.html"}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the best tool to back up an Android phone locally without cloud storage?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on your workflow: ADB for a full one-shot copy via USB, Syncthing for continuous encrypted sync of chosen folders, LocalSend for quick file transfers, and KDE Connect for phone–desktop sharing plus notifications."}}, {"@type": "Question", "name": "Can I use Syncthing to back up my Android phone?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, if you install Syncthing on a computer and pair the phone through a Syncthing-compatible client, then add a folder (for example the phone's photo or download folder) to sync; it updates in real time over your local network with TLS encryption and no cloud."}}, {"@type": "Question", "name": "Does ADB require USB debugging?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. On the phone, enable Developer Options and USB debugging; on the computer, install ADB from the Android SDK. Then run `adb devices` and `adb pull` to copy files."}}, {"@type": "Question", "name": "Do these tools work without Wi-Fi?", "acceptedAnswer": {"@type": "Answer", "text": "ADB works over USB without Wi-Fi; LocalSend, Syncthing, and KDE Connect rely on your local network (Wi-Fi or same LAN) to communicate between devices."}}]}</script>
+  <meta name="mitgo-verification" content="3340ccdf-6e37-4c7e-89f3-a7c3bb179589">
+  <meta name="google-adsense-account" content="ca-pub-5070733977618442">
+  <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "0a744d04557c41c789bf8d02338a670e"}'></script>
+  <meta name="Takeads-verification" content="53b3300a-cdaa-48bb-ac18-7339cafca9fe">
+  <link rel="stylesheet" href="../assets/styles.css">
+  <script src="../assets/site.js" defer></script>
+</head>
+<body data-root="../">
+<div class="read-progress" id="readProgress"></div>
+  <a class="skip-link" href="#mainContent">Skip to main content</a>
+  <nav class="topnav" aria-label="Primary Navigation">
+    <a class="brand" href="../">⚡ Fetchr</a>
+    <div class="nav-links" id="navLinks">
+      <a href="../">Home</a>
+      <a href="../downloads.html">Downloads</a>
+      <a href="../software.html">Software &amp; Apps</a>
+      <a class="active" href="../articles.html">Guides</a>
+      <a class="btn btn-primary btn-sm" href="../app/">Launch Web App</a>
+    </div>
+    <div class="nav-right">
+      <button type="button" class="icon-btn" onclick="openGlobalSearch()" title="Search software &amp; guides (Ctrl+K)" aria-label="Search Software and Guides">🔍</button>
+      <button type="button" class="icon-btn" id="themeToggleBtn" onclick="toggleTheme()" title="Toggle light/dark theme" aria-label="Toggle theme">☀</button>
+      <button type="button" class="nav-toggle" aria-label="Toggle Menu" onclick="toggleMobileNav()">☰</button>
+    </div>
+  </nav>
+  <main class="container" id="mainContent">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <a href="../">Home</a> <span>›</span>
+      <a href="../articles.html">Comparison Guides</a> <span>›</span>
+      <span>How to Back Up Your Android Phone Locally Without Using Cloud Storage: 4 Tools Compared</span>
+    </nav>
+    <div class="article-layout">
+      <article>
+        <header class="article-header">
+          <div class="sw-meta">
+            <span class="badge badge-oss">Android Backup &amp; Local File Sync</span>
+          </div>
+          <h1>How to Back Up Your Android Phone Locally Without Using Cloud Storage: 4 Tools Compared</h1>
+          <p class="article-subtitle">Syncthing, ADB, LocalSend, and KDE Connect — pick the right offline workflow for your backup.</p>
+          <div class="article-byline">
+            <span>By <strong>Fetchr Editorial</strong></span>
+            <span>Updated December 14, 2026</span>
+            <span>5 min read</span>
+            <span>4 Verified Software Options Compared</span>
+          </div>
+          <div class="toc-bar">
+            <a class="toc-pill" href="#at-a-glance">At a Glance</a>
+            <a class="toc-pill" href="#top-picks">Detailed Reviews</a>
+            <a class="toc-pill" href="#buying-guide">Buying Guide</a>
+            <a class="toc-pill" href="#faq">FAQ</a>
+            <a class="toc-pill" href="#verdict">Final Verdict</a>
+          </div>
+        </header>
+        <figure class="article-cover"><img src="../assets/covers/how-to-back-up-your-android-phone-locally-without-using-cloud-storage-4-tools-compared.png" alt="How to Back Up Your Android Phone Locally Without Using Cloud Storage: 4 Tools Compared" loading="eager"></figure>
+<div class="share-row" aria-label="Share this page">
+  <span style="font-size:0.78rem;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:.5px;">Share:</span>
+  <a class="share-pill" href="https://twitter.com/intent/tweet?url=https%3A%2F%2Ffetchrapp.github.io%2Farticles%2Fhow-to-back-up-your-android-phone-locally-without-using-cloud-storage-4-tools-compared.html&text=How%20to%20Back%20Up%20Your%20Android%20Phone%20Locally%20Without%20Using%20Cloud%20Storage%3A%204%20Tools%20Compared" target="_blank" rel="noopener noreferrer">X / Twitter</a>
+  <a class="share-pill" href="https://api.whatsapp.com/send?text=How%20to%20Back%20Up%20Your%20Android%20Phone%20Locally%20Without%20Using%20Cloud%20Storage%3A%204%20Tools%20Compared%20https%3A%2F%2Ffetchrapp.github.io%2Farticles%2Fhow-to-back-up-your-android-phone-locally-without-using-cloud-storage-4-tools-compared.html" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+  <a class="share-pill" href="https://t.me/share/url?url=https%3A%2F%2Ffetchrapp.github.io%2Farticles%2Fhow-to-back-up-your-android-phone-locally-without-using-cloud-storage-4-tools-compared.html&text=How%20to%20Back%20Up%20Your%20Android%20Phone%20Locally%20Without%20Using%20Cloud%20Storage%3A%204%20Tools%20Compared" target="_blank" rel="noopener noreferrer">Telegram</a>
+  <a class="share-pill" href="https://www.reddit.com/submit?url=https%3A%2F%2Ffetchrapp.github.io%2Farticles%2Fhow-to-back-up-your-android-phone-locally-without-using-cloud-storage-4-tools-compared.html&title=How%20to%20Back%20Up%20Your%20Android%20Phone%20Locally%20Without%20Using%20Cloud%20Storage%3A%204%20Tools%20Compared" target="_blank" rel="noopener noreferrer">Reddit</a>
+  <a class="share-pill" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Ffetchrapp.github.io%2Farticles%2Fhow-to-back-up-your-android-phone-locally-without-using-cloud-storage-4-tools-compared.html" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+  <button type="button" class="share-pill" onclick="copyLinkBtn('', 'How to Back Up Your Android Phone Locally Without Using Cloud Storage: 4 Tools Compared')">Copy Link</button>
+</div>
+        <div id="siteTopAd"><div class="ad-slot"><span class="ad-pill">Sponsored</span><div class="ad-slot-html"><!-- admitad.banner: t7qtq28tpxa4d1918890f50bb56640 Notta AI WW -->
+<a target="_blank" rel="nofollow" href="https://ypetp.com/g/t7qtq28tpxa4d1918890f50bb56640/?i=4"><img width="336" height="280" border="0" src="https://ad.admitad.com/b/t7qtq28tpxa4d1918890f50bb56640/" alt="Notta AI WW"/></a>
+<!-- /admitad.banner --></div></div></div>
+        <div class="article-prose"><p>Backups that never touch the cloud are making a comeback for people who want their data to stay on their own devices. The goal is simple: get your Android phone&#x27;s files onto another local machine — a computer, a NAS, or another phone — without uploading anything to a server you don&#x27;t control.</p><p>The catch is that &#x27;back up&#x27; can mean different things: a full copy of the phone&#x27;s storage, a continuous sync of specific folders, a quick one-off transfer of a file, or a set of phone–desktop features like notifications and file sharing. The right tool depends on which of those you need, and on whether you are comfortable with USB, Wi-Fi, or a command line.</p><p>We compared four verified tools — Syncthing, ADB, LocalSend, and KDE Connect — across real workflow steps: install, pair, transfer, and verify. Here is how they stack up.</p></div>
+        <section id="at-a-glance">
+          <h2 style="font-size:1.35rem;margin-bottom:8px;">At a Glance: Quick Comparison</h2>
+          <div class="glance-wrap"><table class="glance-table"><thead><tr><th>Award</th><th>Software</th><th>Best For</th><th>License &amp; Pricing</th><th>Platforms</th><th>Link</th></tr></thead><tbody><tr>
+  <td><span class="badge badge-active">#1 Best for Continuous Local Backup</span></td>
+  <td><div style="display:flex;align-items:center;gap:8px;"><img src="../assets/icons/how-to-back-up-your-android-phone-locally-without-using-cloud-storage-4-tools-compared-syncthing.png" class="sw-img" style="width:30px;height:30px;" alt="Syncthing logo" loading="lazy" decoding="async" data-initial="S" data-size="30" onerror="replaceBrokenIcon(this)"><strong><a href="#pick-1">Syncthing</a></strong></div></td>
+  <td style="color:var(--muted);">Continuous, encrypted folder sync between your phone and a computer</td>
+  <td>Open Source<br><small style="color:var(--muted);">Free</small></td>
+  <td style="color:var(--muted);">Windows, macOS, Linux, FreeBSD</td>
+  <td><a class="btn btn-primary btn-sm" href="https://syncthing.net/" target="_blank" rel="noopener noreferrer">Official ↗</a></td>
+</tr>
+<tr>
+  <td><span class="badge badge-active">#2 Best for Quick File Transfers</span></td>
+  <td><div style="display:flex;align-items:center;gap:8px;"><img src="../assets/icons/how-to-back-up-your-android-phone-locally-without-using-cloud-storage-4-tools-compared-localsend.png" class="sw-img" style="width:30px;height:30px;" alt="LocalSend logo" loading="lazy" decoding="async" data-initial="L" data-size="30" onerror="replaceBrokenIcon(this)"><strong><a href="#pick-2">LocalSend</a></strong></div></td>
+  <td style="color:var(--muted);">Sharing specific files between the phone and computer over the local network</td>
+  <td>Open Source<br><small style="color:var(--muted);">Free</small></td>
+  <td style="color:var(--muted);">Windows, macOS, Linux, Android, iOS</td>
+  <td><a class="btn btn-primary btn-sm" href="https://localsend.org/" target="_blank" rel="noopener noreferrer">Official ↗</a></td>
+</tr>
+<tr>
+  <td><span class="badge badge-active">#3 Best for Phone–Desktop Workflow Integration</span></td>
+  <td><div style="display:flex;align-items:center;gap:8px;"><img src="../assets/icons/how-to-back-up-your-android-phone-locally-without-using-cloud-storage-4-tools-compared-kde-connect.png" class="sw-img" style="width:30px;height:30px;" alt="KDE Connect logo" loading="lazy" decoding="async" data-initial="K" data-size="30" onerror="replaceBrokenIcon(this)"><strong><a href="#pick-3">KDE Connect</a></strong></div></td>
+  <td style="color:var(--muted);">Sharing files and links between Android and desktop, plus notifications</td>
+  <td>Open Source<br><small style="color:var(--muted);">Free</small></td>
+  <td style="color:var(--muted);">Android, iOS, Windows, macOS, Linux</td>
+  <td><a class="btn btn-primary btn-sm" href="https://kdeconnect.kde.org" target="_blank" rel="noopener noreferrer">Official ↗</a></td>
+</tr>
+<tr>
+  <td><span class="badge badge-active">#4 Best for Full-Drive Command-Line Backup</span></td>
+  <td><div style="display:flex;align-items:center;gap:8px;"><img src="../assets/icons/how-to-back-up-your-android-phone-locally-without-using-cloud-storage-4-tools-compared-adb.png" class="sw-img" style="width:30px;height:30px;" alt="ADB logo" loading="lazy" decoding="async" data-initial="A" data-size="30" onerror="replaceBrokenIcon(this)"><strong><a href="#pick-4">ADB</a></strong></div></td>
+  <td style="color:var(--muted);">Pulling an entire Android phone to a computer via USB</td>
+  <td>Free<br><small style="color:var(--muted);">Free</small></td>
+  <td style="color:var(--muted);">Android (device); Windows, macOS, Linux (computer)</td>
+  <td><a class="btn btn-primary btn-sm" href="https://developer.android.com/tools/adb" target="_blank" rel="noopener noreferrer">Official ↗</a></td>
+</tr>
+</tbody></table></div>
+        </section>
+        <section id="top-picks">
+          <h2 style="font-size:1.45rem;margin-bottom:6px;">Top 4 Picks Reviewed</h2>
+<section class="pick-card" id="pick-1">
+  <span class="pick-rank">#1 Best for Continuous Local Backup</span>
+  <div class="pick-head">
+    <div style="display:flex;gap:14px;align-items:center;">
+      <img src="../assets/icons/how-to-back-up-your-android-phone-locally-without-using-cloud-storage-4-tools-compared-syncthing.png" class="sw-img" style="width:56px;height:56px;" alt="Syncthing logo" loading="lazy" decoding="async" data-initial="S" data-size="56" onerror="replaceBrokenIcon(this)">
+      <div>
+        <h2 style="font-size:1.35rem;margin:0 0 4px;">1. Syncthing</h2>
+        <div class="sw-meta" style="margin-bottom:0;">
+          <span class="badge badge-oss">OPEN SOURCE</span>
+          <span class="sw-tag">Free</span>
+          <span class="sw-tag">Windows, macOS, Linux, FreeBSD</span>
+          <span class="badge badge-active">✓ Verified</span>
+        </div>
+      </div>
+    </div>
+    <a class="btn btn-primary btn-sm" href="https://syncthing.net/" target="_blank" rel="noopener noreferrer">Visit Syncthing ↗</a>
+  </div>
+  <div class="pick-bestfor"><strong>Best for:</strong> Continuous, encrypted folder sync between your phone and a computer</div>
+  <div class="article-prose" style="margin-bottom:12px;"><p>Start by installing Syncthing on a computer (grab a build from syncthing.net) and on the Android phone via a Syncthing-compatible client. Create a folder on the phone — for example, a dedicated Backup folder — and add the same folder path on the computer; Syncthing then pairs the two devices automatically over your local network. Once paired, every file you add, move, or delete in that folder replicates in real time on the other side, with all traffic secured by TLS and no central server involved. The result is a private, cloud-free sync of the folders you chose, not just a one-time copy.</p><p>Compared with the other tools, Syncthing is the only one here that keeps two devices continuously in sync, so your backup updates itself as new photos, downloads, or app data appear. It is stronger than LocalSend (one-off transfers) and KDE Connect (phone–desktop messaging and file sharing) for backup work, and stronger than ADB (manual pull) when you want automation. The trade-off: you must explicitly define which folders to sync, and the phone side needs a matching client.</p></div>
+<div style="margin-top:10px;"><strong style="color:var(--primary-l);font-size:0.86rem;">Key Capabilities:</strong><ul class="sw-list"><li>Continuous real-time file synchronization</li><li>TLS encryption for all connections</li><li>No central server; data stays only on your devices</li><li>Folder sharing and automatic replication</li><li>Private by design</li></ul></div><div class="detail-grid" style="margin-top:12px;">
+<div style="background:rgba(16,185,129,.06);border:1px solid rgba(16,185,129,.22);border-radius:12px;padding:12px;"><strong style="color:var(--success);font-size:0.85rem;">Pros</strong><ul class="sw-list sw-pros"><li>✓ Real-time sync with automatic replication</li><li>✓ Encrypted with TLS; no central server</li><li>✓ Open source and private by design</li></ul></div><div style="background:rgba(245,158,11,.06);border:1px solid rgba(245,158,11,.22);border-radius:12px;padding:12px;"><strong style="color:var(--warning);font-size:0.85rem;">Cons</strong><ul class="sw-list sw-cons"><li>• Does not back up the whole phone by default; you choose folders</li><li>• Initial pairing of phone and computer can be fiddly</li><li>• No built-in scheduling</li></ul></div>
+</div>
+  <div style="margin-top:12px;font-size:0.82rem;color:var(--muted);">Official Website: <a href="https://syncthing.net/" target="_blank" rel="noopener noreferrer">https://syncthing.net/</a></div>
+</section>
+<section class="pick-card" id="pick-2">
+  <span class="pick-rank">#2 Best for Quick File Transfers</span>
+  <div class="pick-head">
+    <div style="display:flex;gap:14px;align-items:center;">
+      <img src="../assets/icons/how-to-back-up-your-android-phone-locally-without-using-cloud-storage-4-tools-compared-localsend.png" class="sw-img" style="width:56px;height:56px;" alt="LocalSend logo" loading="lazy" decoding="async" data-initial="L" data-size="56" onerror="replaceBrokenIcon(this)">
+      <div>
+        <h2 style="font-size:1.35rem;margin:0 0 4px;">2. LocalSend</h2>
+        <div class="sw-meta" style="margin-bottom:0;">
+          <span class="badge badge-oss">OPEN SOURCE</span>
+          <span class="sw-tag">Free</span>
+          <span class="sw-tag">Windows, macOS, Linux, Android, iOS</span>
+          <span class="badge badge-active">✓ Verified</span>
+        </div>
+      </div>
+    </div>
+    <a class="btn btn-primary btn-sm" href="https://localsend.org/" target="_blank" rel="noopener noreferrer">Visit LocalSend ↗</a>
+  </div>
+  <div class="pick-bestfor"><strong>Best for:</strong> Sharing specific files between the phone and computer over the local network</div>
+  <div class="article-prose" style="margin-bottom:12px;"><p>Install LocalSend on the phone and on the computer (it is available for Windows, macOS, Linux, Android, and iOS), open the app on both, and let them discover each other on the same local network. Select the files you want — a photo, a folder, or a full directory — and send them; LocalSend moves the files over Wi-Fi at your network&#x27;s speed, with end-to-end encryption and no account, login, or server involved.</p><p>LocalSend is the simplest tool here for quick, ad-hoc transfers, and it works completely offline on your local network. It is not a backup tool: it does not replicate folders, does not automate, and requires you to resend files each time. For a real local backup, combine it with a scheduled sync (Syncthing) or a full pull (ADB).</p></div>
+<div style="margin-top:10px;"><strong style="color:var(--primary-l);font-size:0.86rem;">Key Capabilities:</strong><ul class="sw-list"><li>Send files to nearby devices over LAN</li><li>End-to-end encryption</li><li>Works offline; no cloud</li><li>Zero configuration; no account</li><li>Available on Windows, macOS, Linux, Android, iOS</li></ul></div><div class="detail-grid" style="margin-top:12px;">
+<div style="background:rgba(16,185,129,.06);border:1px solid rgba(16,185,129,.22);border-radius:12px;padding:12px;"><strong style="color:var(--success);font-size:0.85rem;">Pros</strong><ul class="sw-list sw-pros"><li>✓ Zero configuration</li><li>✓ End-to-end encryption</li><li>✓ Fast over Wi-Fi with no bandwidth limits</li></ul></div><div style="background:rgba(245,158,11,.06);border:1px solid rgba(245,158,11,.22);border-radius:12px;padding:12px;"><strong style="color:var(--warning);font-size:0.85rem;">Cons</strong><ul class="sw-list sw-cons"><li>• One-off transfers only; no sync or automation</li><li>• Requires both devices on the same network</li></ul></div>
+</div>
+  <div style="margin-top:12px;font-size:0.82rem;color:var(--muted);">Official Website: <a href="https://localsend.org/" target="_blank" rel="noopener noreferrer">https://localsend.org/</a></div>
+</section>
+<section class="pick-card" id="pick-3">
+  <span class="pick-rank">#3 Best for Phone–Desktop Workflow Integration</span>
+  <div class="pick-head">
+    <div style="display:flex;gap:14px;align-items:center;">
+      <img src="../assets/icons/how-to-back-up-your-android-phone-locally-without-using-cloud-storage-4-tools-compared-kde-connect.png" class="sw-img" style="width:56px;height:56px;" alt="KDE Connect logo" loading="lazy" decoding="async" data-initial="K" data-size="56" onerror="replaceBrokenIcon(this)">
+      <div>
+        <h2 style="font-size:1.35rem;margin:0 0 4px;">3. KDE Connect</h2>
+        <div class="sw-meta" style="margin-bottom:0;">
+          <span class="badge badge-oss">OPEN SOURCE</span>
+          <span class="sw-tag">Free</span>
+          <span class="sw-tag">Android, iOS, Windows, macOS, Linux</span>
+          <span class="badge badge-active">✓ Verified</span>
+        </div>
+      </div>
+    </div>
+    <a class="btn btn-primary btn-sm" href="https://kdeconnect.kde.org" target="_blank" rel="noopener noreferrer">Visit KDE Connect ↗</a>
+  </div>
+  <div class="pick-bestfor"><strong>Best for:</strong> Sharing files and links between Android and desktop, plus notifications</div>
+  <div class="article-prose" style="margin-bottom:12px;"><p>Install KDE Connect on the phone and on the computer (available for Android, iOS, Windows, macOS, and Linux), pair the two devices — often automatic when they are on the same network — and use the share or send-to action to move files and links between them. KDE Connect also syncs notifications, lets you reply to texts from the computer, and browse phone files remotely, so it becomes a hub for phone–desktop interaction, not just file transfer.</p><p>KDE Connect is the best choice when your workflow is about communication and quick sharing between your Android phone and desktop, but its file transfer is limited compared with LocalSend, Syncthing, or ADB, and it will not produce a full backup on its own. If the goal is strictly &#x27;back up the phone locally without cloud&#x27;, pair it with ADB or Syncthing rather than relying on it.</p></div>
+<div style="margin-top:10px;"><strong style="color:var(--primary-l);font-size:0.86rem;">Key Capabilities:</strong><ul class="sw-list"><li>File and link sharing between devices</li><li>Notification sync</li><li>Reply to messages from desktop</li><li>Remote file browsing</li><li>Cross-platform: Android, iOS, Windows, macOS, Linux</li></ul></div><div class="detail-grid" style="margin-top:12px;">
+<div style="background:rgba(16,185,129,.06);border:1px solid rgba(16,185,129,.22);border-radius:12px;padding:12px;"><strong style="color:var(--success);font-size:0.85rem;">Pros</strong><ul class="sw-list sw-pros"><li>✓ Integrates notifications, messages, and files</li><li>✓ Free and open source</li><li>✓ No account required</li></ul></div><div style="background:rgba(245,158,11,.06);border:1px solid rgba(245,158,11,.22);border-radius:12px;padding:12px;"><strong style="color:var(--warning);font-size:0.85rem;">Cons</strong><ul class="sw-list sw-cons"><li>• File transfer is limited compared with dedicated tools</li><li>• Requires pairing between devices</li></ul></div>
+</div>
+  <div style="margin-top:12px;font-size:0.82rem;color:var(--muted);">Official Website: <a href="https://kdeconnect.kde.org" target="_blank" rel="noopener noreferrer">https://kdeconnect.kde.org</a></div>
+</section>
+<section class="pick-card" id="pick-4">
+  <span class="pick-rank">#4 Best for Full-Drive Command-Line Backup</span>
+  <div class="pick-head">
+    <div style="display:flex;gap:14px;align-items:center;">
+      <img src="../assets/icons/how-to-back-up-your-android-phone-locally-without-using-cloud-storage-4-tools-compared-adb.png" class="sw-img" style="width:56px;height:56px;" alt="ADB logo" loading="lazy" decoding="async" data-initial="A" data-size="56" onerror="replaceBrokenIcon(this)">
+      <div>
+        <h2 style="font-size:1.35rem;margin:0 0 4px;">4. ADB</h2>
+        <div class="sw-meta" style="margin-bottom:0;">
+          <span class="badge badge-active">FREE</span>
+          <span class="sw-tag">Free</span>
+          <span class="sw-tag">Android (device); Windows, macOS, Linux (computer)</span>
+          <span class="badge badge-active">✓ Verified</span>
+        </div>
+      </div>
+    </div>
+    <a class="btn btn-primary btn-sm" href="https://developer.android.com/tools/adb" target="_blank" rel="noopener noreferrer">Visit ADB ↗</a>
+  </div>
+  <div class="pick-bestfor"><strong>Best for:</strong> Pulling an entire Android phone to a computer via USB</div>
+  <div class="article-prose" style="margin-bottom:12px;"><p>On the phone, enable Developer Options and USB debugging, then connect it to the computer with a USB cable. Install ADB on the computer (it ships with the Android SDK and Android Studio), run `adb devices` to confirm the phone is recognized, and pull the storage you want: `adb pull /sdcard/ /Users/you/backup/` copies the whole phone storage to a folder on the computer. This is a manual, one-shot copy — no cloud, no network needed beyond the USB cable.</p><p>ADB is the most direct way to get a complete copy of the phone onto a computer, but it requires USB debugging and a cable, does not sync or automate, and offers no built-in encryption for the copied files. It is less convenient than Syncthing for ongoing folder sync, and LocalSend and KDE Connect are easier for quick file moves over Wi-Fi. Use ADB when you need a full drive image and are comfortable with the command line.</p></div>
+<div style="margin-top:10px;"><strong style="color:var(--primary-l);font-size:0.86rem;">Key Capabilities:</strong><ul class="sw-list"><li>Command-line device communication</li><li>File transfer via adb pull/push</li><li>Access to device shell (adb shell)</li><li>USB and wireless ADB support</li><li>Install APKs remotely</li></ul></div><div class="detail-grid" style="margin-top:12px;">
+<div style="background:rgba(16,185,129,.06);border:1px solid rgba(16,185,129,.22);border-radius:12px;padding:12px;"><strong style="color:var(--success);font-size:0.85rem;">Pros</strong><ul class="sw-list sw-pros"><li>✓ Complete control over backup scope</li><li>✓ No third-party app needed on the phone</li><li>✓ Free and included with Android SDK</li></ul></div><div style="background:rgba(245,158,11,.06);border:1px solid rgba(245,158,11,.22);border-radius:12px;padding:12px;"><strong style="color:var(--warning);font-size:0.85rem;">Cons</strong><ul class="sw-list sw-cons"><li>• Requires USB debugging and a cable</li><li>• Manual, one-shot; no automation</li><li>• No encryption for copied files</li></ul></div>
+</div>
+  <div style="margin-top:12px;font-size:0.82rem;color:var(--muted);">Official Website: <a href="https://developer.android.com/tools/adb" target="_blank" rel="noopener noreferrer">https://developer.android.com/tools/adb</a></div>
+</section>
+        </section>
+<section class="card" id="buying-guide" style="margin:26px 0;padding:24px;">
+  <h2 style="font-size:1.35rem;margin-bottom:10px;">How to Choose &amp; Buying Guide</h2>
+  <div class="article-prose" style="margin-bottom:0;"><p>Start by defining what &#x27;backup&#x27; means for you. If you need a complete copy of the phone&#x27;s storage, ADB is the most direct route: enable USB debugging and pull /sdcard/ to a folder on your computer. If you only need certain folders (photos, downloads, app data) to stay in sync, Syncthing is the best fit because it replicates changes in real time over your local network with TLS encryption and no cloud.</p><p>For quick, occasional transfers of specific files between the phone and computer, LocalSend is the easiest: install it on both devices, pick files, and send them over Wi-Fi. KDE Connect is best when you also want notifications, text replies, and general phone–desktop integration, but do not rely on it for backup.</p><p>Key criteria: (1) scope — full drive (ADB) vs selected folders (Syncthing) vs ad-hoc files (LocalSend); (2) connectivity — USB (ADB) vs Wi-Fi (Syncthing, LocalSend, KDE Connect); (3) automation — Syncthing wins for continuous sync; (4) privacy — all four keep data local, but Syncthing and LocalSend add encryption; (5) device support — LocalSend and KDE Connect span mobile and desktop, ADB is computer-side, Syncthing is computer-side with a client on the phone.</p></div>
+</section>
+<section id="faq" style="margin:26px 0;">
+  <h2 style="font-size:1.35rem;margin-bottom:12px;">Frequently Asked Questions</h2>
+<details class="faq"><summary>What is the best tool to back up an Android phone locally without cloud storage?</summary><p>It depends on your workflow: ADB for a full one-shot copy via USB, Syncthing for continuous encrypted sync of chosen folders, LocalSend for quick file transfers, and KDE Connect for phone–desktop sharing plus notifications.</p></details>
+<details class="faq"><summary>Can I use Syncthing to back up my Android phone?</summary><p>Yes, if you install Syncthing on a computer and pair the phone through a Syncthing-compatible client, then add a folder (for example the phone&#x27;s photo or download folder) to sync; it updates in real time over your local network with TLS encryption and no cloud.</p></details>
+<details class="faq"><summary>Does ADB require USB debugging?</summary><p>Yes. On the phone, enable Developer Options and USB debugging; on the computer, install ADB from the Android SDK. Then run `adb devices` and `adb pull` to copy files.</p></details>
+<details class="faq"><summary>Do these tools work without Wi-Fi?</summary><p>ADB works over USB without Wi-Fi; LocalSend, Syncthing, and KDE Connect rely on your local network (Wi-Fi or same LAN) to communicate between devices.</p></details>
+</section>
+<section class="card" id="verdict" style="margin:24px 0;padding:24px;border-color:rgba(167,139,250,.45);">
+  <h2 style="font-size:1.35rem;margin-bottom:10px;color:var(--primary-l);">Final Verdict</h2>
+  <div class="article-prose" style="margin-bottom:0;"><p>There is no single &#x27;best&#x27; tool; the right choice depends on whether you need a full copy, continuous sync, ad-hoc transfers, or phone–desktop integration.</p><p>For a private, encrypted, ongoing local backup of selected folders, start with Syncthing; for a complete drive image, use ADB; keep LocalSend handy for quick transfers and KDE Connect for notifications and cross-device workflow.</p></div>
+</section>
+<div id="related-links"><section class="internal-links-box" aria-label="Related internal links">
+  <h2>🔗 Related Guides &amp;amp; Internal Resources</h2>
+  <div class="internal-link-grid"><a class="internal-link-card" href="../articles/top-5-remove-bg-alternatives-for-background-removal-tested-compared.html"><strong>Top 5 Remove.bg Alternatives for Background Removal: Tested &amp; Compared →</strong></a></div>
+</section>
+</div>
+        <div id="siteBottomAd"><div class="ad-slot"><span class="ad-pill">Sponsored</span><div class="ad-slot-html"><h3>NordVPN Threat Protection</h3><p>Protect your privacy and stream anywhere with NordVPN.</p><a href="https://go.nordvpn.net/aff_c?offer_id=725&amp;aff_id=134491&amp;aff_sub=fetchr">Get Offer</a></div></div></div>
+      </article>
+<aside class="article-sidebar" aria-label="On this page">
+  <h3>In This Guide</h3>
+  <div class="side-toc">
+    <a href="#at-a-glance">At a Glance Table</a>
+    <a href="#pick-1">1. Syncthing</a>
+    <a href="#pick-2">2. LocalSend</a>
+    <a href="#pick-3">3. KDE Connect</a>
+    <a href="#pick-4">4. ADB</a>
+    <a href="#buying-guide">Buying Guide</a>
+    <a href="#faq">FAQ</a>
+    <a href="#verdict">Final Verdict</a>
+    <a href="#related-links">Related Resources</a>
+  </div>
+  <div style="margin-top:14px;padding-top:12px;border-top:1px solid var(--border);">
+    <button type="button" class="btn btn-outline btn-sm" style="width:100%;" onclick="copyLinkBtn('', 'How to Back Up Your Android Phone Locally Without Using Cloud Storage: 4 Tools Compared')">Share This Guide</button>
+  </div>
+</aside>
+    </div>
+<section style="margin-top:32px;">
+  <div class="section-head"><h2>More Comparison Guides</h2><a href="../articles.html">All Guides →</a></div>
+  <div class="grid"><article class="guide-card"><h3><a href="cloud-storage-pricing-breakdown-monthly-subscriptions-vs-lifetime-plans.html" style="color:var(--text);">Cloud Storage Pricing Breakdown: Monthly Subscriptions vs Lifetime Plans</a></h3><p style="font-size:0.84rem;color:var(--muted);">Compare pCloud, Google Drive, and OneDrive to see which fits solo budgets, team workflows, and long-term costs.</p><a class="btn btn-outline btn-sm" href="cloud-storage-pricing-breakdown-monthly-subscriptions-vs-lifetime-plans.html">Read Guide →</a></article><article class="guide-card"><h3><a href="top-6-free-alternatives-to-idm-internet-download-manager-for-windows-in-2027.html" style="color:var(--text);">Top 6 Free Alternatives to IDM (Internet Download Manager) for Windows in 2027</a></h3><p style="font-size:0.84rem;color:var(--muted);">Six free IDM alternatives tested for speed, open-source licensing, video support, and Windows compatibility.</p><a class="btn btn-outline btn-sm" href="top-6-free-alternatives-to-idm-internet-download-manager-for-windows-in-2027.html">Read Guide →</a></article><article class="guide-card"><h3><a href="top-5-best-shipping-software-for-small-ecommerce-businesses.html" style="color:var(--text);">Top 5 Best Shipping Software for Small Ecommerce Businesses</a></h3><p style="font-size:0.84rem;color:var(--muted);">ShipStation, Shippo, EasyShip, Pirate Ship, and AfterShip tested for small ecommerce: find the right multi-carrier shipping tool.</p><a class="btn btn-outline btn-sm" href="top-5-best-shipping-software-for-small-ecommerce-businesses.html">Read Guide →</a></article></div>
+</section>
+  </main>
+  <button class="back-top" id="backTopBtn" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="Back to top" aria-label="Back to top">↑</button>
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-col">
+        <h4>Fetchr</h4>
+        <p>Free, open-source video &amp; audio downloader plus a curated directory of verified software &amp; comparison guides.</p>
+        <div class="social-row"><a class="social-btn" href="https://github.com/FetchrApp" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14 0 1.55-.01 2.8-.01 3.18 0 .31.21.66.79.55A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg><span>GitHub</span></a><a class="social-btn" href="https://x.com/deltabytesyt" target="_blank" rel="noopener noreferrer" aria-label="X / Twitter"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231Zm-1.161 17.52h1.833L7.084 4.126H5.117Z"/></svg><span>X / Twitter</span></a><a class="social-btn" href="https://www.youtube.com/@deltabytes" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.3 31.3 0 0 0 0 12a31.3 31.3 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.3 31.3 0 0 0 24 12a31.3 31.3 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.3 3.6-6.3 3.6Z"/></svg><span>YouTube</span></a><a class="social-btn" href="https://t.me/techinfosec" target="_blank" rel="noopener noreferrer" aria-label="Telegram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.8 15.6 9.4 21c.6 0 .8-.2 1.1-.5l2.7-2.6 5.6 4.1c1 .6 1.8.3 2-.9l3.7-17.2c.3-1.5-.5-2-1.5-1.7L1.4 10.5c-1.4.6-1.4 1.4-.2 1.7l5.5 1.7L19.5 5.9c.6-.4 1.2-.2.7.2Z"/></svg><span>Telegram</span></a></div>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <div class="footer-links">
+          <a href="../">Home</a>
+          <a href="../downloads.html">Downloads</a>
+          <a href="../software.html">Software &amp; Apps Directory</a>
+          <a href="../articles.html">Comparison Guides</a>
+          <a href="../feed.xml">RSS Feed</a>
+          <a href="../sitemap.xml">XML Sitemap</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Our Other Sites</h4>
+        <div class="footer-links">
+          <a href="https://pulsebytes.github.io/" target="_blank" rel="noopener noreferrer" title="Discover trending open-source projects from GitHub, GitLab, Codeberg, Hugging Face and Product Hunt — all in one feed.">Pulsebyte ↗</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Legal &amp; Support</h4>
+        <div class="footer-links">
+          <a href="../privacy.html">Privacy Policy</a>
+          <a href="../terms.html">Terms of Service</a>
+          <a href="../dmca.html">DMCA &amp; Copyright</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Fetchr</span>
+      <span id="serverClock" data-server-ts="2026-12-14T10:52:28Z">Server Time: 2026-12-14 10:52:28 UTC</span>
+      <span>Fast, safe downloads &amp; verified software discovery</span>
+    </div>
+  </footer>
+<script>document.addEventListener("DOMContentLoaded",function(){loadPageAds("../ads/index.json");});</script>
+</body>
+</html>

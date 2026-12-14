@@ -1,5 +1,115 @@
 [
   {
+    "id": "1d09161f-9112-4c4c-9a5c-e749c3fb183b",
+    "slug": "how-to-back-up-your-android-phone-locally-without-using-cloud-storage-4-tools-compared",
+    "title": "How to Back Up Your Android Phone Locally Without Using Cloud Storage: 4 Tools Compared",
+    "subtitle": "Syncthing, ADB, LocalSend, and KDE Connect \u2014 pick the right offline workflow for your backup.",
+    "target_app": "",
+    "category": "Android Backup & Local File Sync",
+    "author": "Fetchr Editorial",
+    "status": "published",
+    "is_sponsored": 0,
+    "sponsor_name": "",
+    "sponsor_url": "",
+    "intro": "Backups that never touch the cloud are making a comeback for people who want their data to stay on their own devices. The goal is simple: get your Android phone's files onto another local machine \u2014 a computer, a NAS, or another phone \u2014 without uploading anything to a server you don't control.\n\nThe catch is that 'back up' can mean different things: a full copy of the phone's storage, a continuous sync of specific folders, a quick one-off transfer of a file, or a set of phone\u2013desktop features like notifications and file sharing. The right tool depends on which of those you need, and on whether you are comfortable with USB, Wi-Fi, or a command line.\n\nWe compared four verified tools \u2014 Syncthing, ADB, LocalSend, and KDE Connect \u2014 across real workflow steps: install, pair, transfer, and verify. Here is how they stack up.",
+    "items": [
+      {
+        "name": "Syncthing",
+        "rank_label": "#1 Best for Continuous Local Backup",
+        "best_for": "Continuous, encrypted folder sync between your phone and a computer",
+        "official_url": "https://syncthing.net/",
+        "icon_url": "assets/icons/how-to-back-up-your-android-phone-locally-without-using-cloud-storage-4-tools-compared-syncthing.png",
+        "license_type": "open-source",
+        "pricing": "Free",
+        "platforms": "Windows, macOS, Linux, FreeBSD",
+        "review": "Start by installing Syncthing on a computer (grab a build from syncthing.net) and on the Android phone via a Syncthing-compatible client. Create a folder on the phone \u2014 for example, a dedicated Backup folder \u2014 and add the same folder path on the computer; Syncthing then pairs the two devices automatically over your local network. Once paired, every file you add, move, or delete in that folder replicates in real time on the other side, with all traffic secured by TLS and no central server involved. The result is a private, cloud-free sync of the folders you chose, not just a one-time copy.\n\nCompared with the other tools, Syncthing is the only one here that keeps two devices continuously in sync, so your backup updates itself as new photos, downloads, or app data appear. It is stronger than LocalSend (one-off transfers) and KDE Connect (phone\u2013desktop messaging and file sharing) for backup work, and stronger than ADB (manual pull) when you want automation. The trade-off: you must explicitly define which folders to sync, and the phone side needs a matching client.",
+        "features": "Continuous real-time file synchronization\nTLS encryption for all connections\nNo central server; data stays only on your devices\nFolder sharing and automatic replication\nPrivate by design",
+        "pros": "Real-time sync with automatic replication\nEncrypted with TLS; no central server\nOpen source and private by design",
+        "cons": "Does not back up the whole phone by default; you choose folders\nInitial pairing of phone and computer can be fiddly\nNo built-in scheduling",
+        "verified": 1
+      },
+      {
+        "name": "LocalSend",
+        "rank_label": "#2 Best for Quick File Transfers",
+        "best_for": "Sharing specific files between the phone and computer over the local network",
+        "official_url": "https://localsend.org/",
+        "icon_url": "assets/icons/how-to-back-up-your-android-phone-locally-without-using-cloud-storage-4-tools-compared-localsend.png",
+        "license_type": "open-source",
+        "pricing": "Free",
+        "platforms": "Windows, macOS, Linux, Android, iOS",
+        "review": "Install LocalSend on the phone and on the computer (it is available for Windows, macOS, Linux, Android, and iOS), open the app on both, and let them discover each other on the same local network. Select the files you want \u2014 a photo, a folder, or a full directory \u2014 and send them; LocalSend moves the files over Wi-Fi at your network's speed, with end-to-end encryption and no account, login, or server involved.\n\nLocalSend is the simplest tool here for quick, ad-hoc transfers, and it works completely offline on your local network. It is not a backup tool: it does not replicate folders, does not automate, and requires you to resend files each time. For a real local backup, combine it with a scheduled sync (Syncthing) or a full pull (ADB).",
+        "features": "Send files to nearby devices over LAN\nEnd-to-end encryption\nWorks offline; no cloud\nZero configuration; no account\nAvailable on Windows, macOS, Linux, Android, iOS",
+        "pros": "Zero configuration\nEnd-to-end encryption\nFast over Wi-Fi with no bandwidth limits",
+        "cons": "One-off transfers only; no sync or automation\nRequires both devices on the same network",
+        "verified": 1
+      },
+      {
+        "name": "KDE Connect",
+        "rank_label": "#3 Best for Phone\u2013Desktop Workflow Integration",
+        "best_for": "Sharing files and links between Android and desktop, plus notifications",
+        "official_url": "https://kdeconnect.kde.org",
+        "icon_url": "assets/icons/how-to-back-up-your-android-phone-locally-without-using-cloud-storage-4-tools-compared-kde-connect.png",
+        "license_type": "open-source",
+        "pricing": "Free",
+        "platforms": "Android, iOS, Windows, macOS, Linux",
+        "review": "Install KDE Connect on the phone and on the computer (available for Android, iOS, Windows, macOS, and Linux), pair the two devices \u2014 often automatic when they are on the same network \u2014 and use the share or send-to action to move files and links between them. KDE Connect also syncs notifications, lets you reply to texts from the computer, and browse phone files remotely, so it becomes a hub for phone\u2013desktop interaction, not just file transfer.\n\nKDE Connect is the best choice when your workflow is about communication and quick sharing between your Android phone and desktop, but its file transfer is limited compared with LocalSend, Syncthing, or ADB, and it will not produce a full backup on its own. If the goal is strictly 'back up the phone locally without cloud', pair it with ADB or Syncthing rather than relying on it.",
+        "features": "File and link sharing between devices\nNotification sync\nReply to messages from desktop\nRemote file browsing\nCross-platform: Android, iOS, Windows, macOS, Linux",
+        "pros": "Integrates notifications, messages, and files\nFree and open source\nNo account required",
+        "cons": "File transfer is limited compared with dedicated tools\nRequires pairing between devices",
+        "verified": 1
+      },
+      {
+        "name": "ADB",
+        "rank_label": "#4 Best for Full-Drive Command-Line Backup",
+        "best_for": "Pulling an entire Android phone to a computer via USB",
+        "official_url": "https://developer.android.com/tools/adb",
+        "icon_url": "assets/icons/how-to-back-up-your-android-phone-locally-without-using-cloud-storage-4-tools-compared-adb.png",
+        "license_type": "free",
+        "pricing": "Free",
+        "platforms": "Android (device); Windows, macOS, Linux (computer)",
+        "review": "On the phone, enable Developer Options and USB debugging, then connect it to the computer with a USB cable. Install ADB on the computer (it ships with the Android SDK and Android Studio), run `adb devices` to confirm the phone is recognized, and pull the storage you want: `adb pull /sdcard/ /Users/you/backup/` copies the whole phone storage to a folder on the computer. This is a manual, one-shot copy \u2014 no cloud, no network needed beyond the USB cable.\n\nADB is the most direct way to get a complete copy of the phone onto a computer, but it requires USB debugging and a cable, does not sync or automate, and offers no built-in encryption for the copied files. It is less convenient than Syncthing for ongoing folder sync, and LocalSend and KDE Connect are easier for quick file moves over Wi-Fi. Use ADB when you need a full drive image and are comfortable with the command line.",
+        "features": "Command-line device communication\nFile transfer via adb pull/push\nAccess to device shell (adb shell)\nUSB and wireless ADB support\nInstall APKs remotely",
+        "pros": "Complete control over backup scope\nNo third-party app needed on the phone\nFree and included with Android SDK",
+        "cons": "Requires USB debugging and a cable\nManual, one-shot; no automation\nNo encryption for copied files",
+        "verified": 1
+      }
+    ],
+    "ad_placements": [],
+    "internal_links": [
+      {
+        "title": "Top 5 Remove.bg Alternatives for Background Removal: Tested & Compared",
+        "url": "articles/top-5-remove-bg-alternatives-for-background-removal-tested-compared.html",
+        "note": ""
+      }
+    ],
+    "buying_guide": "Start by defining what 'backup' means for you. If you need a complete copy of the phone's storage, ADB is the most direct route: enable USB debugging and pull /sdcard/ to a folder on your computer. If you only need certain folders (photos, downloads, app data) to stay in sync, Syncthing is the best fit because it replicates changes in real time over your local network with TLS encryption and no cloud.\n\nFor quick, occasional transfers of specific files between the phone and computer, LocalSend is the easiest: install it on both devices, pick files, and send them over Wi-Fi. KDE Connect is best when you also want notifications, text replies, and general phone\u2013desktop integration, but do not rely on it for backup.\n\nKey criteria: (1) scope \u2014 full drive (ADB) vs selected folders (Syncthing) vs ad-hoc files (LocalSend); (2) connectivity \u2014 USB (ADB) vs Wi-Fi (Syncthing, LocalSend, KDE Connect); (3) automation \u2014 Syncthing wins for continuous sync; (4) privacy \u2014 all four keep data local, but Syncthing and LocalSend add encryption; (5) device support \u2014 LocalSend and KDE Connect span mobile and desktop, ADB is computer-side, Syncthing is computer-side with a client on the phone.",
+    "faqs": [
+      {
+        "question": "What is the best tool to back up an Android phone locally without cloud storage?",
+        "answer": "It depends on your workflow: ADB for a full one-shot copy via USB, Syncthing for continuous encrypted sync of chosen folders, LocalSend for quick file transfers, and KDE Connect for phone\u2013desktop sharing plus notifications."
+      },
+      {
+        "question": "Can I use Syncthing to back up my Android phone?",
+        "answer": "Yes, if you install Syncthing on a computer and pair the phone through a Syncthing-compatible client, then add a folder (for example the phone's photo or download folder) to sync; it updates in real time over your local network with TLS encryption and no cloud."
+      },
+      {
+        "question": "Does ADB require USB debugging?",
+        "answer": "Yes. On the phone, enable Developer Options and USB debugging; on the computer, install ADB from the Android SDK. Then run `adb devices` and `adb pull` to copy files."
+      },
+      {
+        "question": "Do these tools work without Wi-Fi?",
+        "answer": "ADB works over USB without Wi-Fi; LocalSend, Syncthing, and KDE Connect rely on your local network (Wi-Fi or same LAN) to communicate between devices."
+      }
+    ],
+    "conclusion": "There is no single 'best' tool; the right choice depends on whether you need a full copy, continuous sync, ad-hoc transfers, or phone\u2013desktop integration.\n\nFor a private, encrypted, ongoing local backup of selected folders, start with Syncthing; for a complete drive image, use ADB; keep LocalSend handy for quick transfers and KDE Connect for notifications and cross-device workflow.",
+    "seo_title": "Back Up Android Phone Locally Without Cloud: 4 Tools",
+    "seo_description": "Compare Syncthing, ADB, LocalSend, and KDE Connect to back up an Android phone locally without cloud storage. Learn workflows and trade-offs.",
+    "keywords": "android backup, local backup, without cloud, syncthing, adb, localsend, kde connect, android file transfer, offline backup",
+    "cover_image": "assets/covers/how-to-back-up-your-android-phone-locally-without-using-cloud-storage-4-tools-compared.png",
+    "created_at": "2026-12-14T10:48:21",
+    "updated_at": "2026-12-14T10:49:53"
+  },
+  {
     "id": "42b6d5a5-a76b-4860-85e6-40cf52a55f16",
     "slug": "cloud-storage-pricing-breakdown-monthly-subscriptions-vs-lifetime-plans",
     "title": "Cloud Storage Pricing Breakdown: Monthly Subscriptions vs Lifetime Plans",
@@ -1279,7 +1389,7 @@
         "rank_label": "#9 Best File Sync",
         "best_for": "Private file synchronization",
         "official_url": "https://syncthing.net",
-        "icon_url": "assets/icons/best-android-apps-to-install-on-a-new-phone-tested-ranked-syncthing.png",
+        "icon_url": "assets/icons/how-to-back-up-your-android-phone-locally-without-using-cloud-storage-4-tools-compared-syncthing.png",
         "license_type": "open-source",
         "pricing": "Free / Open Source",
         "platforms": "Android, iOS, Windows, macOS, Linux, BSD",
