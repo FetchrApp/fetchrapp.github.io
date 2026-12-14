@@ -35,7 +35,8 @@
   <link rel="stylesheet" href="../assets/styles.css">
   <script src="../assets/site.js" defer></script>
 </head>
-<body>
+<body data-root="../">
+  <a class="skip-link" href="#mainContent">Skip to main content</a>
   <nav class="topnav" aria-label="Primary Navigation">
     <a class="brand" href="../">⚡ Fetchr</a>
     <div class="nav-links" id="navLinks">
@@ -46,12 +47,12 @@
       <a class="btn btn-primary btn-sm" href="../app/">Launch Web App</a>
     </div>
     <div class="nav-right">
-      <a class="icon-btn" href="../software.html" title="Search directory" aria-label="Search Software Directory">🔍</a>
+      <button type="button" class="icon-btn" onclick="openGlobalSearch()" title="Search software &amp; guides (Ctrl+K)" aria-label="Search Software and Guides">🔍</button>
       <button type="button" class="icon-btn" id="themeToggleBtn" onclick="toggleTheme()" title="Toggle light/dark theme" aria-label="Toggle theme">☀</button>
       <button type="button" class="nav-toggle" aria-label="Toggle Menu" onclick="toggleMobileNav()">☰</button>
     </div>
   </nav>
-  <main class="container">
+  <main class="container" id="mainContent">
     <nav class="breadcrumbs" aria-label="Breadcrumb">
       <a href="../">Home</a> <span>›</span>
       <a href="../software.html">Software &amp; Apps</a> <span>›</span>
@@ -75,11 +76,19 @@
           <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px;">
             <a class="btn btn-primary" href="https://dwgx.github.io/WindsurfAPI/" target="_blank" rel="noopener noreferrer">Visit Official Website ↗</a>
             <a class="btn btn-ghost" href="../software.html">← Back to Directory</a>
-            <button type="button" class="btn btn-outline" onclick="copyLinkBtn('', 'WindsurfAPI')">Copy Share Link</button>
           </div>
+<div class="share-row" aria-label="Share this page">
+  <span style="font-size:0.78rem;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:.5px;">Share:</span>
+  <a class="share-pill" href="https://twitter.com/intent/tweet?url=https%3A%2F%2Ffetchrapp.github.io%2Fsoftware%2Fwindsurfapi.html&text=WindsurfAPI" target="_blank" rel="noopener noreferrer">X / Twitter</a>
+  <a class="share-pill" href="https://api.whatsapp.com/send?text=WindsurfAPI%20https%3A%2F%2Ffetchrapp.github.io%2Fsoftware%2Fwindsurfapi.html" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+  <a class="share-pill" href="https://t.me/share/url?url=https%3A%2F%2Ffetchrapp.github.io%2Fsoftware%2Fwindsurfapi.html&text=WindsurfAPI" target="_blank" rel="noopener noreferrer">Telegram</a>
+  <a class="share-pill" href="https://www.reddit.com/submit?url=https%3A%2F%2Ffetchrapp.github.io%2Fsoftware%2Fwindsurfapi.html&title=WindsurfAPI" target="_blank" rel="noopener noreferrer">Reddit</a>
+  <a class="share-pill" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Ffetchrapp.github.io%2Fsoftware%2Fwindsurfapi.html" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+  <button type="button" class="share-pill" onclick="copyLinkBtn('', 'WindsurfAPI')">Copy Link</button>
+</div>
         </div>
       </header>
-      <div id="siteTopAd"><div class="ad-slot"><span class="ad-pill">Sponsored</span><div style="flex:1;"><!-- admitad.banner: t7qtq28tpxa4d1918890f50bb56640 Notta AI WW -->
+      <div id="siteTopAd"><div class="ad-slot"><span class="ad-pill">Sponsored</span><div class="ad-slot-html"><!-- admitad.banner: t7qtq28tpxa4d1918890f50bb56640 Notta AI WW -->
 <a target="_blank" rel="nofollow" href="https://ypetp.com/g/t7qtq28tpxa4d1918890f50bb56640/?i=4"><img width="336" height="280" border="0" src="https://ad.admitad.com/b/t7qtq28tpxa4d1918890f50bb56640/" alt="Notta AI WW"/></a>
 <!-- /admitad.banner --></div></div></div>
       <div class="detail-grid">
@@ -107,7 +116,7 @@
   <div class="section-head"><h2>Related &amp; Alternative Software</h2><a href="../software.html">All Software →</a></div>
   <div class="grid"><article class="card"><h3><a href="cursor.html">Cursor</a></h3><p style="font-size:0.84rem;">AI code editor</p><a class="btn btn-outline btn-sm" href="cursor.html">View Details →</a></article><article class="card"><h3><a href="vphone-windows.html">vphone-windows</a></h3><p style="font-size:0.84rem;">Run a full virtual iPhone in a window on an ordinary Windows PC.</p><a class="btn btn-outline btn-sm" href="vphone-windows.html">View Details →</a></article><article class="card"><h3><a href="updated-zbrush.html">Updated ZBrush</a></h3><p style="font-size:0.84rem;">Digital sculpting and 3D modeling tool</p><a class="btn btn-outline btn-sm" href="updated-zbrush.html">View Details →</a></article><article class="card"><h3><a href="cinema-4d.html">Cinema 4D</a></h3><p style="font-size:0.84rem;">3D motion graphics and visualization software</p><a class="btn btn-outline btn-sm" href="cinema-4d.html">View Details →</a></article></div>
 </section>
-    <div id="siteBottomAd" style="margin-top:24px;"><div class="ad-slot"><span class="ad-pill">Sponsored</span><div style="flex:1;"><h3>NordVPN Threat Protection</h3><p>Protect your privacy and stream anywhere with NordVPN.</p><a href="https://go.nordvpn.net/aff_c?offer_id=725&amp;aff_id=134491&amp;aff_sub=fetchr">Get Offer</a></div></div></div>
+    <div id="siteBottomAd" style="margin-top:24px;"><div class="ad-slot"><span class="ad-pill">Sponsored</span><div class="ad-slot-html"><h3>NordVPN Threat Protection</h3><p>Protect your privacy and stream anywhere with NordVPN.</p><a href="https://go.nordvpn.net/aff_c?offer_id=725&amp;aff_id=134491&amp;aff_sub=fetchr">Get Offer</a></div></div></div>
   </main>
   <button class="back-top" id="backTopBtn" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="Back to top" aria-label="Back to top">↑</button>
   <footer>
@@ -145,7 +154,7 @@
     </div>
     <div class="footer-bottom">
       <span>&copy; 2026 Fetchr</span>
-      <span id="serverClock" data-server-ts="2026-12-14T08:56:35Z">Server Time: 2026-12-14 08:56:35 UTC</span>
+      <span id="serverClock" data-server-ts="2026-12-14T10:16:10Z">Server Time: 2026-12-14 10:16:10 UTC</span>
       <span>Fast, safe downloads &amp; verified software discovery</span>
     </div>
   </footer>

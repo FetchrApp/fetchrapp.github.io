@@ -67,10 +67,10 @@ function _renderAd(elId, ad) {
   const el = document.getElementById(elId);
   if (!el || !ad) return;
   if (ad.html_content && ad.html_content.trim()) {
-    el.innerHTML = '<div class="ad-slot"><span class="ad-pill">Sponsored</span><div style="flex:1;">' + ad.html_content + '</div></div>';
+    el.innerHTML = '<div class="ad-slot"><span class="ad-pill">Sponsored</span><div class="ad-slot-html">' + ad.html_content + '</div></div>';
     return;
   }
-  const img = ad.image_url ? '<img src="' + _escAd(ad.image_url) + '" alt="" loading="lazy" style="width:52px;height:52px;object-fit:cover;border-radius:10px;" onerror="this.style.display=\'none\'">' : '';
+  const img = ad.image_url ? '<img src="' + _escAd(ad.image_url) + '" alt="" loading="lazy" style="width:52px;height:52px;object-fit:cover;border-radius:10px;margin:0;" onerror="this.style.display=\'none\'">' : '';
   el.innerHTML = '<div class="ad-slot">' + img
     + '<div style="flex:1;min-width:180px;"><div style="display:flex;align-items:center;gap:8px;margin-bottom:3px;"><span class="ad-pill">Sponsored</span><strong>' + _escAd(ad.title || 'Featured') + '</strong></div>'
     + '<div style="color:var(--muted);font-size:0.86rem;">' + _escAd(ad.description || '') + '</div></div>'
@@ -177,6 +177,75 @@ document.addEventListener('DOMContentLoaded', () => {
       setInterval(renderClock, 1000);
     }
   }
+});
+
+window.__gsearchCache = null;
+function _getSiteRoot() {
+  return (document.body && document.body.dataset && document.body.dataset.root) ? document.body.dataset.root : '';
+}
+function openGlobalSearch() {
+  let modal = document.getElementById('globalSearchModal');
+  if (!modal) {
+    modal = document.createElement('div');
+    modal.id = 'globalSearchModal';
+    modal.className = 'gsearch-backdrop';
+    modal.innerHTML = '<div class="gsearch-box">'
+      + '<div style="display:flex;gap:8px;align-items:center;">'
+      + '<input class="sw-input" id="gsearchInput" placeholder="Search software, alternatives, and guides…" aria-label="Search Fetchr">'
+      + '<button type="button" class="btn btn-ghost btn-sm" onclick="closeGlobalSearch()">Esc</button>'
+      + '</div><div class="gsearch-results" id="gsearchResults"><div style="color:var(--muted);font-size:0.86rem;">Type to search across all software &amp; guides…</div></div></div>';
+    modal.addEventListener('click', e => { if (e.target === modal) closeGlobalSearch(); });
+    document.body.appendChild(modal);
+    document.getElementById('gsearchInput').addEventListener('input', runGlobalSearch);
+  }
+  modal.classList.add('open');
+  const inp = document.getElementById('gsearchInput');
+  if (inp) { inp.focus(); inp.select(); }
+  if (!window.__gsearchCache) {
+    const rp = _getSiteRoot();
+    Promise.all([
+      fetch(rp + 'software.json').then(r => r.json()).catch(() => []),
+      fetch(rp + 'articles.json').then(r => r.json()).catch(() => []),
+    ]).then(([sw, art]) => {
+      window.__gsearchCache = { sw: Array.isArray(sw) ? sw : [], art: Array.isArray(art) ? art : [] };
+      runGlobalSearch();
+    });
+  }
+}
+function closeGlobalSearch() {
+  const m = document.getElementById('globalSearchModal');
+  if (m) m.classList.remove('open');
+}
+function runGlobalSearch() {
+  const box = document.getElementById('gsearchResults');
+  const inp = document.getElementById('gsearchInput');
+  if (!box || !inp) return;
+  const q = (inp.value || '').trim().toLowerCase();
+  const data = window.__gsearchCache;
+  if (!data) { box.innerHTML = '<div style="color:var(--muted);font-size:0.86rem;">Loading index…</div>'; return; }
+  const rp = _getSiteRoot();
+  const hits = [];
+  data.art.forEach(a => {
+    const hay = (a.title + ' ' + (a.subtitle || '') + ' ' + (a.category || '') + ' ' + (a.target_app || '')).toLowerCase();
+    if (!q || hay.includes(q)) hits.push({ kind: 'Guide', title: a.title, sub: a.category || 'Comparison Guide', href: rp + 'articles/' + encodeURIComponent(a.slug) + '.html' });
+  });
+  data.sw.forEach(s => {
+    const hay = (s.name + ' ' + (s.tagline || '') + ' ' + (s.category || '') + ' ' + (s.alternative_to || '')).toLowerCase();
+    if (!q || hay.includes(q)) hits.push({ kind: 'Software', title: s.name, sub: (s.category || 'Utilities') + ' • ' + (s.license_type || 'free').toUpperCase(), href: rp + 'software/' + encodeURIComponent(s.slug) + '.html' });
+  });
+  if (!hits.length) {
+    box.innerHTML = '<div style="color:var(--muted);font-size:0.86rem;padding:8px;">No matching software or guides found.</div>';
+    return;
+  }
+  box.innerHTML = hits.slice(0, 14).map(h =>
+    '<a class="gsearch-item" href="' + _escAd(h.href) + '">'
+    + '<div><strong>' + _escAd(h.title) + '</strong><div style="font-size:0.78rem;color:var(--muted);">' + _escAd(h.sub) + '</div></div>'
+    + '<span class="badge ' + (h.kind === 'Guide' ? 'badge-oss' : 'badge-active') + '">' + h.kind + '</span></a>'
+  ).join('');
+}
+document.addEventListener('keydown', e => {
+  if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); openGlobalSearch(); }
+  else if (e.key === 'Escape') { closeGlobalSearch(); }
 });
 
 window.addEventListener('scroll', () => {

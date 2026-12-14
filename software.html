@@ -36,7 +36,8 @@
   <link rel="stylesheet" href="assets/styles.css">
   <script src="assets/site.js" defer></script>
 </head>
-<body>
+<body data-root="">
+  <a class="skip-link" href="#mainContent">Skip to main content</a>
   <nav class="topnav" aria-label="Primary Navigation">
     <a class="brand" href="./">⚡ Fetchr</a>
     <div class="nav-links" id="navLinks">
@@ -47,28 +48,40 @@
       <a class="btn btn-primary btn-sm" href="app/">Launch Web App</a>
     </div>
     <div class="nav-right">
-      <a class="icon-btn" href="software.html" title="Search directory" aria-label="Search Software Directory">🔍</a>
+      <button type="button" class="icon-btn" onclick="openGlobalSearch()" title="Search software &amp; guides (Ctrl+K)" aria-label="Search Software and Guides">🔍</button>
       <button type="button" class="icon-btn" id="themeToggleBtn" onclick="toggleTheme()" title="Toggle light/dark theme" aria-label="Toggle theme">☀</button>
       <button type="button" class="nav-toggle" aria-label="Toggle Menu" onclick="toggleMobileNav()">☰</button>
     </div>
   </nav>
-  <main class="container">
+  <main class="container" id="mainContent">
     <div class="breadcrumbs"><a href="./">Home</a> <span>›</span> <span>Software &amp; Apps Directory</span></div>
     <header class="sw-dir-header">
       <h1>Software &amp; Apps Directory</h1>
       <p>Discover verified open-source, free, and freemium software &amp; in-depth comparison guides — complete with key features, pros &amp; cons, side-by-side comparison, and direct official links.</p>
     </header>
 
-    <div id="siteTopAd"><div class="ad-slot"><span class="ad-pill">Sponsored</span><div style="flex:1;"><!-- admitad.banner: t7qtq28tpxa4d1918890f50bb56640 Notta AI WW -->
+    <div id="siteTopAd"><div class="ad-slot"><span class="ad-pill">Sponsored</span><div class="ad-slot-html"><!-- admitad.banner: t7qtq28tpxa4d1918890f50bb56640 Notta AI WW -->
 <a target="_blank" rel="nofollow" href="https://ypetp.com/g/t7qtq28tpxa4d1918890f50bb56640/?i=4"><img width="336" height="280" border="0" src="https://ad.admitad.com/b/t7qtq28tpxa4d1918890f50bb56640/" alt="Notta AI WW"/></a>
 <!-- /admitad.banner --></div></div></div>
 
     <section class="guides-strip" id="guides">
       <div class="section-head" style="margin-top:16px;">
         <h2>📚 Editorial Comparison Guides &amp; Alternatives</h2>
-        <a href="articles.html" style="font-size:0.88rem;">View all 15 guide(s) →</a>
+        <a href="articles.html" style="font-size:0.88rem;">View all 16 guide(s) →</a>
       </div>
       <div class="grid"><article class="guide-card">
+  <div>
+    <div class="sw-meta" style="margin-bottom:8px;">
+      <span class="badge badge-oss">Download Managers</span>
+      <span class="sw-tag">6 Tools Compared</span>
+      <span class="sw-tag">Alt to Top 6 Free Alternatives to IDM (Internet Download Manager) for Windows in 2027</span>
+    </div>
+    <h3 style="font-size:1.12rem;margin-bottom:6px;"><a href="articles/top-6-free-alternatives-to-idm-internet-download-manager-for-windows-in-2027.html" style="color:var(--text);">Top 6 Free Alternatives to IDM (Internet Download Manager) for Windows in 2027</a></h3>
+    <p style="font-size:0.86rem;color:var(--muted);">Six free IDM alternatives tested for speed, open-source licensing, video support, and Windows compatibility.</p>
+  </div>
+  <a class="btn btn-primary btn-sm" href="articles/top-6-free-alternatives-to-idm-internet-download-manager-for-windows-in-2027.html">Read Comparison Guide →</a>
+</article>
+<article class="guide-card">
   <div>
     <div class="sw-meta" style="margin-bottom:8px;">
       <span class="badge badge-oss">Shipping Software</span>
@@ -89,18 +102,6 @@
     <p style="font-size:0.86rem;color:var(--muted);">A practical, tested comparison of the top online course creation tools for teachers, ranked by use case.</p>
   </div>
   <a class="btn btn-primary btn-sm" href="articles/best-online-course-creation-software-for-teachers-8-tools-tested-ranked.html">Read Comparison Guide →</a>
-</article>
-<article class="guide-card">
-  <div>
-    <div class="sw-meta" style="margin-bottom:8px;">
-      <span class="badge badge-oss">Offline Utilities</span>
-      <span class="sw-tag">5 Tools Compared</span>
-      <span class="sw-tag">Alt to Best Offline Android Apps That Work Without Internet</span>
-    </div>
-    <h3 style="font-size:1.12rem;margin-bottom:6px;"><a href="articles/best-offline-android-apps-that-work-without-internet-tested-ranked.html" style="color:var(--text);">Best Offline Android Apps That Work Without Internet: Tested &amp; Ranked</a></h3>
-    <p style="font-size:0.86rem;color:var(--muted);">Five free, open-source Android apps for offline knowledge, maps, media, and terminals — tested for true internet-free use.</p>
-  </div>
-  <a class="btn btn-primary btn-sm" href="articles/best-offline-android-apps-that-work-without-internet-tested-ranked.html">Read Comparison Guide →</a>
 </article>
 </div>
     </section>
@@ -420,7 +421,7 @@
       <button type="button" class="btn btn-outline" onclick="loadMoreSoftware()">Show More Apps ↓</button>
     </div>
 
-    <div id="siteBottomAd" style="margin-top:28px;"><div class="ad-slot"><span class="ad-pill">Sponsored</span><div style="flex:1;"><h3>NordVPN Threat Protection</h3><p>Protect your privacy and stream anywhere with NordVPN.</p><a href="https://go.nordvpn.net/aff_c?offer_id=725&amp;aff_id=134491&amp;aff_sub=fetchr">Get Offer</a></div></div></div>
+    <div id="siteBottomAd" style="margin-top:28px;"><div class="ad-slot"><span class="ad-pill">Sponsored</span><div class="ad-slot-html"><h3>NordVPN Threat Protection</h3><p>Protect your privacy and stream anywhere with NordVPN.</p><a href="https://go.nordvpn.net/aff_c?offer_id=725&amp;aff_id=134491&amp;aff_sub=fetchr">Get Offer</a></div></div></div>
   </main>
 
   <div class="compare-bar" id="compareBar">
@@ -475,7 +476,7 @@
     </div>
     <div class="footer-bottom">
       <span>&copy; 2026 Fetchr</span>
-      <span id="serverClock" data-server-ts="2026-12-14T08:56:35Z">Server Time: 2026-12-14 08:56:35 UTC</span>
+      <span id="serverClock" data-server-ts="2026-12-14T10:16:10Z">Server Time: 2026-12-14 10:16:10 UTC</span>
       <span>Fast, safe downloads &amp; verified software discovery</span>
     </div>
   </footer>
@@ -753,8 +754,7 @@ document.addEventListener('keydown', e => {
     e.preventDefault(); document.getElementById('swSearch').focus();
   } else if (e.key === 'Escape') { closeCompareModal(); }
 });
-try { const seed = JSON.parse(document.getElementById('swSeedData').textContent || '[]'); if (seed.length) initSoftware(seed); } catch {}
-fetch('software.json').then(r => r.json()).then(items => { if (Array.isArray(items)) initSoftware(items); }).catch(() => {});
+try { const seed = JSON.parse(document.getElementById('swSeedData').textContent || '[]'); if (seed.length) { initSoftware(seed); } else { fetch('software.json').then(r => r.json()).then(items => { if (Array.isArray(items)) initSoftware(items); }).catch(() => {}); } } catch { fetch('software.json').then(r => r.json()).then(items => { if (Array.isArray(items)) initSoftware(items); }).catch(() => {}); }
 </script>
 </body>
 </html>

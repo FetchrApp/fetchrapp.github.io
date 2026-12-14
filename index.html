@@ -36,7 +36,8 @@
   <link rel="stylesheet" href="assets/styles.css">
   <script src="assets/site.js" defer></script>
 </head>
-<body>
+<body data-root="">
+  <a class="skip-link" href="#mainContent">Skip to main content</a>
   <nav class="topnav" aria-label="Primary Navigation">
     <a class="brand" href="./">⚡ Fetchr</a>
     <div class="nav-links" id="navLinks">
@@ -47,12 +48,12 @@
       <a class="btn btn-primary btn-sm" href="app/">Launch Web App</a>
     </div>
     <div class="nav-right">
-      <a class="icon-btn" href="software.html" title="Search directory" aria-label="Search Software Directory">🔍</a>
+      <button type="button" class="icon-btn" onclick="openGlobalSearch()" title="Search software &amp; guides (Ctrl+K)" aria-label="Search Software and Guides">🔍</button>
       <button type="button" class="icon-btn" id="themeToggleBtn" onclick="toggleTheme()" title="Toggle light/dark theme" aria-label="Toggle theme">☀</button>
       <button type="button" class="nav-toggle" aria-label="Toggle Menu" onclick="toggleMobileNav()">☰</button>
     </div>
   </nav>
-  <main class="container">
+  <main class="container" id="mainContent">
     <section class="hero">
       <div class="hero-pill">Release v0.1.0 • Windows, Android &amp; Web</div>
       <h1>Download &amp; Play Media <span>Anywhere</span>.</h1>
@@ -65,26 +66,14 @@
       </div>
       <div class="os-hint" id="osHint"></div>
     </section>
-    <div id="siteTopAd"><div class="ad-slot"><span class="ad-pill">Sponsored</span><div style="flex:1;"><!-- admitad.banner: t7qtq28tpxa4d1918890f50bb56640 Notta AI WW -->
+    <div id="siteTopAd"><div class="ad-slot"><span class="ad-pill">Sponsored</span><div class="ad-slot-html"><!-- admitad.banner: t7qtq28tpxa4d1918890f50bb56640 Notta AI WW -->
 <a target="_blank" rel="nofollow" href="https://ypetp.com/g/t7qtq28tpxa4d1918890f50bb56640/?i=4"><img width="336" height="280" border="0" src="https://ad.admitad.com/b/t7qtq28tpxa4d1918890f50bb56640/" alt="Notta AI WW"/></a>
 <!-- /admitad.banner --></div></div></div>
     <section class="stats-grid" aria-label="Platform Statistics">
-      <div class="stat-card">
-        <div class="stat-val">0</div>
-        <div class="stat-lbl">Total Downloads</div>
-      </div>
-      <div class="stat-card">
-        <div class="stat-val">0</div>
-        <div class="stat-lbl">Active Users</div>
-      </div>
-      <div class="stat-card">
-        <div class="stat-val">9</div>
-        <div class="stat-lbl">Verified Apps Listed</div>
-      </div>
-      <div class="stat-card">
-        <div class="stat-val">15</div>
-        <div class="stat-lbl">Editorial Guides</div>
-      </div>
+      <div class="stat-card"><div class="stat-val">9</div><div class="stat-lbl">Verified Apps Listed</div></div>
+      <div class="stat-card"><div class="stat-val">16</div><div class="stat-lbl">Editorial Guides</div></div>
+      <div class="stat-card"><div class="stat-val">1000+</div><div class="stat-lbl">Supported Sites</div></div>
+      <div class="stat-card"><div class="stat-val">100%</div><div class="stat-lbl">Free &amp; Open Source</div></div>
     </section>
 
     <div class="section-head"><h2>Why Fetchr</h2></div>
@@ -104,6 +93,18 @@
     <div class="grid">
       <article class="guide-card">
         <div>
+          <img class="guide-thumb" src="assets/covers/top-6-free-alternatives-to-idm-internet-download-manager-for-windows-in-2027.png" alt="Top 6 Free Alternatives to IDM (Internet Download Manager) for Windows in 2027" loading="lazy">
+          <div class="sw-meta" style="margin-bottom:8px;">
+            <span class="badge badge-oss">Download Managers • 6 Compared</span>
+          </div>
+          <h3 style="margin-bottom:6px;"><a href="articles/top-6-free-alternatives-to-idm-internet-download-manager-for-windows-in-2027.html" style="color:var(--text);">Top 6 Free Alternatives to IDM (Internet Download Manager) for Windows in 2027</a></h3>
+          <p style="font-size:0.84rem;color:var(--muted);margin-bottom:10px;">Six free IDM alternatives tested for speed, open-source licensing, video support, and Windows compatibility.</p>
+        </div>
+        <a class="btn btn-primary btn-sm" href="articles/top-6-free-alternatives-to-idm-internet-download-manager-for-windows-in-2027.html">Read Full Guide →</a>
+      </article>
+      <article class="guide-card">
+        <div>
+          <img class="guide-thumb" src="assets/covers/top-5-best-shipping-software-for-small-ecommerce-businesses.png" alt="Top 5 Best Shipping Software for Small Ecommerce Businesses" loading="lazy">
           <div class="sw-meta" style="margin-bottom:8px;">
             <span class="badge badge-oss">Shipping Software • 5 Compared</span>
           </div>
@@ -114,6 +115,7 @@
       </article>
       <article class="guide-card">
         <div>
+          <img class="guide-thumb" src="assets/covers/best-online-course-creation-software-for-teachers-8-tools-tested-ranked.png" alt="Best Online Course Creation Software for Teachers: 8 Tools Tested &amp; Ranked" loading="lazy">
           <div class="sw-meta" style="margin-bottom:8px;">
             <span class="badge badge-oss">Online Course Creation Software • 8 Compared</span>
           </div>
@@ -121,16 +123,6 @@
           <p style="font-size:0.84rem;color:var(--muted);margin-bottom:10px;">A practical, tested comparison of the top online course creation tools for teachers, ranked by use case.</p>
         </div>
         <a class="btn btn-primary btn-sm" href="articles/best-online-course-creation-software-for-teachers-8-tools-tested-ranked.html">Read Full Guide →</a>
-      </article>
-      <article class="guide-card">
-        <div>
-          <div class="sw-meta" style="margin-bottom:8px;">
-            <span class="badge badge-oss">Offline Utilities • 5 Compared</span>
-          </div>
-          <h3 style="margin-bottom:6px;"><a href="articles/best-offline-android-apps-that-work-without-internet-tested-ranked.html" style="color:var(--text);">Best Offline Android Apps That Work Without Internet: Tested &amp; Ranked</a></h3>
-          <p style="font-size:0.84rem;color:var(--muted);margin-bottom:10px;">Five free, open-source Android apps for offline knowledge, maps, media, and terminals — tested for true internet-free use.</p>
-        </div>
-        <a class="btn btn-primary btn-sm" href="articles/best-offline-android-apps-that-work-without-internet-tested-ranked.html">Read Full Guide →</a>
       </article>
     </div>
 
@@ -259,7 +251,7 @@
     <details class="faq"><summary>Is Fetchr free and open-source?</summary><p>Yes. Fetchr is free to download and run on Windows, Android, and Web.</p></details>
     <details class="faq"><summary>How are listings in the Software &amp; Apps Directory verified?</summary><p>Every verified listing checks live official websites, Wikidata/Wikipedia, or repositories and links directly to the publisher instead of third-party repackagers.</p></details>
     <details class="faq"><summary>Can I compare software alternatives side-by-side?</summary><p>Yes! Open the <a href="software.html">Software &amp; Apps Directory</a>, select up to 4 apps with Compare, or browse our <a href="articles.html">Comparison Guides</a>.</p></details>
-    <div id="siteBottomAd"><div class="ad-slot"><span class="ad-pill">Sponsored</span><div style="flex:1;"><h3>NordVPN Threat Protection</h3><p>Protect your privacy and stream anywhere with NordVPN.</p><a href="https://go.nordvpn.net/aff_c?offer_id=725&amp;aff_id=134491&amp;aff_sub=fetchr">Get Offer</a></div></div></div>
+    <div id="siteBottomAd"><div class="ad-slot"><span class="ad-pill">Sponsored</span><div class="ad-slot-html"><h3>NordVPN Threat Protection</h3><p>Protect your privacy and stream anywhere with NordVPN.</p><a href="https://go.nordvpn.net/aff_c?offer_id=725&amp;aff_id=134491&amp;aff_sub=fetchr">Get Offer</a></div></div></div>
   </main>
   <button class="back-top" id="backTopBtn" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="Back to top" aria-label="Back to top">↑</button>
   <footer>
@@ -297,7 +289,7 @@
     </div>
     <div class="footer-bottom">
       <span>&copy; 2026 Fetchr</span>
-      <span id="serverClock" data-server-ts="2026-12-14T08:56:35Z">Server Time: 2026-12-14 08:56:35 UTC</span>
+      <span id="serverClock" data-server-ts="2026-12-14T10:16:10Z">Server Time: 2026-12-14 10:16:10 UTC</span>
       <span>Fast, safe downloads &amp; verified software discovery</span>
     </div>
   </footer>

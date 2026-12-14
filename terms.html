@@ -34,7 +34,8 @@
   <link rel="stylesheet" href="assets/styles.css">
   <script src="assets/site.js" defer></script>
 </head>
-<body>
+<body data-root="">
+  <a class="skip-link" href="#mainContent">Skip to main content</a>
   <nav class="topnav" aria-label="Primary Navigation">
     <a class="brand" href="./">⚡ Fetchr</a>
     <div class="nav-links" id="navLinks">
@@ -45,12 +46,12 @@
       <a class="btn btn-primary btn-sm" href="app/">Launch Web App</a>
     </div>
     <div class="nav-right">
-      <a class="icon-btn" href="software.html" title="Search directory" aria-label="Search Software Directory">🔍</a>
+      <button type="button" class="icon-btn" onclick="openGlobalSearch()" title="Search software &amp; guides (Ctrl+K)" aria-label="Search Software and Guides">🔍</button>
       <button type="button" class="icon-btn" id="themeToggleBtn" onclick="toggleTheme()" title="Toggle light/dark theme" aria-label="Toggle theme">☀</button>
       <button type="button" class="nav-toggle" aria-label="Toggle Menu" onclick="toggleMobileNav()">☰</button>
     </div>
   </nav>
-  <main class="container">
+  <main class="container" id="mainContent">
     <div class="breadcrumbs"><a href="./">Home</a> <span>›</span> <span>Terms of Service</span></div>
     <header class="legal-hero">
       <span class="badge badge-oss">Official Legal Document</span>
@@ -123,7 +124,7 @@
     </div>
     <div class="footer-bottom">
       <span>&copy; 2026 Fetchr</span>
-      <span id="serverClock" data-server-ts="2026-12-14T08:56:35Z">Server Time: 2026-12-14 08:56:35 UTC</span>
+      <span id="serverClock" data-server-ts="2026-12-14T10:16:10Z">Server Time: 2026-12-14 10:16:10 UTC</span>
       <span>Fast, safe downloads &amp; verified software discovery</span>
     </div>
   </footer>

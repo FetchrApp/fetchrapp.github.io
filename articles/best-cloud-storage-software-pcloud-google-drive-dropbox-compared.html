@@ -40,8 +40,9 @@
   <link rel="stylesheet" href="../assets/styles.css">
   <script src="../assets/site.js" defer></script>
 </head>
-<body>
+<body data-root="../">
 <div class="read-progress" id="readProgress"></div>
+  <a class="skip-link" href="#mainContent">Skip to main content</a>
   <nav class="topnav" aria-label="Primary Navigation">
     <a class="brand" href="../">⚡ Fetchr</a>
     <div class="nav-links" id="navLinks">
@@ -52,12 +53,12 @@
       <a class="btn btn-primary btn-sm" href="../app/">Launch Web App</a>
     </div>
     <div class="nav-right">
-      <a class="icon-btn" href="../software.html" title="Search directory" aria-label="Search Software Directory">🔍</a>
+      <button type="button" class="icon-btn" onclick="openGlobalSearch()" title="Search software &amp; guides (Ctrl+K)" aria-label="Search Software and Guides">🔍</button>
       <button type="button" class="icon-btn" id="themeToggleBtn" onclick="toggleTheme()" title="Toggle light/dark theme" aria-label="Toggle theme">☀</button>
       <button type="button" class="nav-toggle" aria-label="Toggle Menu" onclick="toggleMobileNav()">☰</button>
     </div>
   </nav>
-  <main class="container">
+  <main class="container" id="mainContent">
     <nav class="breadcrumbs" aria-label="Breadcrumb">
       <a href="../">Home</a> <span>›</span>
       <a href="../articles.html">Comparison Guides</a> <span>›</span>
@@ -86,7 +87,16 @@
             <a class="toc-pill" href="#verdict">Final Verdict</a>
           </div>
         </header>
-        <div id="siteTopAd"><div class="ad-slot"><span class="ad-pill">Sponsored</span><div style="flex:1;"><!-- admitad.banner: t7qtq28tpxa4d1918890f50bb56640 Notta AI WW -->
+<div class="share-row" aria-label="Share this page">
+  <span style="font-size:0.78rem;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:.5px;">Share:</span>
+  <a class="share-pill" href="https://twitter.com/intent/tweet?url=https%3A%2F%2Ffetchrapp.github.io%2Farticles%2Fbest-cloud-storage-software-pcloud-google-drive-dropbox-compared.html&text=Best%20Cloud%20Storage%20Software%3A%20pCloud%2C%20Google%20Drive%20%26%20Dropbox%20Compared" target="_blank" rel="noopener noreferrer">X / Twitter</a>
+  <a class="share-pill" href="https://api.whatsapp.com/send?text=Best%20Cloud%20Storage%20Software%3A%20pCloud%2C%20Google%20Drive%20%26%20Dropbox%20Compared%20https%3A%2F%2Ffetchrapp.github.io%2Farticles%2Fbest-cloud-storage-software-pcloud-google-drive-dropbox-compared.html" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+  <a class="share-pill" href="https://t.me/share/url?url=https%3A%2F%2Ffetchrapp.github.io%2Farticles%2Fbest-cloud-storage-software-pcloud-google-drive-dropbox-compared.html&text=Best%20Cloud%20Storage%20Software%3A%20pCloud%2C%20Google%20Drive%20%26%20Dropbox%20Compared" target="_blank" rel="noopener noreferrer">Telegram</a>
+  <a class="share-pill" href="https://www.reddit.com/submit?url=https%3A%2F%2Ffetchrapp.github.io%2Farticles%2Fbest-cloud-storage-software-pcloud-google-drive-dropbox-compared.html&title=Best%20Cloud%20Storage%20Software%3A%20pCloud%2C%20Google%20Drive%20%26%20Dropbox%20Compared" target="_blank" rel="noopener noreferrer">Reddit</a>
+  <a class="share-pill" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Ffetchrapp.github.io%2Farticles%2Fbest-cloud-storage-software-pcloud-google-drive-dropbox-compared.html" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+  <button type="button" class="share-pill" onclick="copyLinkBtn('', 'Best Cloud Storage Software: pCloud, Google Drive &amp; Dropbox Compared')">Copy Link</button>
+</div>
+        <div id="siteTopAd"><div class="ad-slot"><span class="ad-pill">Sponsored</span><div class="ad-slot-html"><!-- admitad.banner: t7qtq28tpxa4d1918890f50bb56640 Notta AI WW -->
 <a target="_blank" rel="nofollow" href="https://ypetp.com/g/t7qtq28tpxa4d1918890f50bb56640/?i=4"><img width="336" height="280" border="0" src="https://ad.admitad.com/b/t7qtq28tpxa4d1918890f50bb56640/" alt="Notta AI WW"/></a>
 <!-- /admitad.banner --></div></div></div>
         <div class="article-prose"><p>Choosing a cloud storage service has never been about raw capacity alone. The best option for you depends on how you plan to use the service: collaborating on documents in real time, keeping files synchronized across many devices, or protecting sensitive data with encryption and data residency controls.</p><p>This comparison covers pCloud, Google Drive, and Dropbox, three of the most widely used cloud storage services, and breaks down verified facts: free tier sizes, pricing models, platform support, and standout features. Our verdict: Google Drive leads for collaboration and ecosystem integration, pCloud wins for privacy and data control, and Dropbox remains the most mature sync-and-integration choice.</p></div>
@@ -209,7 +219,7 @@
   <h2 style="font-size:1.35rem;margin-bottom:10px;color:var(--primary-l);">Final Verdict</h2>
   <div class="article-prose" style="margin-bottom:0;"><p>None of the three is strictly best for everyone. Google Drive delivers the most generous free tier and the strongest collaboration, pCloud stands out for privacy, data residency, and lifetime pricing, and Dropbox remains the most mature sync and integration choice. If you are already in the Google ecosystem, start with Google Drive; otherwise match the service to your privacy and usage needs as described above.</p></div>
 </section>
-        <div id="siteBottomAd"><div class="ad-slot"><span class="ad-pill">Sponsored</span><div style="flex:1;"><h3>NordVPN Threat Protection</h3><p>Protect your privacy and stream anywhere with NordVPN.</p><a href="https://go.nordvpn.net/aff_c?offer_id=725&amp;aff_id=134491&amp;aff_sub=fetchr">Get Offer</a></div></div></div>
+        <div id="siteBottomAd"><div class="ad-slot"><span class="ad-pill">Sponsored</span><div class="ad-slot-html"><h3>NordVPN Threat Protection</h3><p>Protect your privacy and stream anywhere with NordVPN.</p><a href="https://go.nordvpn.net/aff_c?offer_id=725&amp;aff_id=134491&amp;aff_sub=fetchr">Get Offer</a></div></div></div>
       </article>
 <aside class="article-sidebar" aria-label="On this page">
   <h3>In This Guide</h3>
@@ -229,7 +239,7 @@
     </div>
 <section style="margin-top:32px;">
   <div class="section-head"><h2>More Comparison Guides</h2><a href="../articles.html">All Guides →</a></div>
-  <div class="grid"><article class="guide-card"><h3><a href="top-5-best-shipping-software-for-small-ecommerce-businesses.html" style="color:var(--text);">Top 5 Best Shipping Software for Small Ecommerce Businesses</a></h3><p style="font-size:0.84rem;color:var(--muted);">ShipStation, Shippo, EasyShip, Pirate Ship, and AfterShip tested for small ecommerce: find the right multi-carrier shipping tool.</p><a class="btn btn-outline btn-sm" href="top-5-best-shipping-software-for-small-ecommerce-businesses.html">Read Guide →</a></article><article class="guide-card"><h3><a href="best-online-course-creation-software-for-teachers-8-tools-tested-ranked.html" style="color:var(--text);">Best Online Course Creation Software for Teachers: 8 Tools Tested &amp; Ranked</a></h3><p style="font-size:0.84rem;color:var(--muted);">A practical, tested comparison of the top online course creation tools for teachers, ranked by use case.</p><a class="btn btn-outline btn-sm" href="best-online-course-creation-software-for-teachers-8-tools-tested-ranked.html">Read Guide →</a></article><article class="guide-card"><h3><a href="best-offline-android-apps-that-work-without-internet-tested-ranked.html" style="color:var(--text);">Best Offline Android Apps That Work Without Internet: Tested &amp; Ranked</a></h3><p style="font-size:0.84rem;color:var(--muted);">Five free, open-source Android apps for offline knowledge, maps, media, and terminals — tested for true internet-free use.</p><a class="btn btn-outline btn-sm" href="best-offline-android-apps-that-work-without-internet-tested-ranked.html">Read Guide →</a></article></div>
+  <div class="grid"><article class="guide-card"><h3><a href="top-6-free-alternatives-to-idm-internet-download-manager-for-windows-in-2027.html" style="color:var(--text);">Top 6 Free Alternatives to IDM (Internet Download Manager) for Windows in 2027</a></h3><p style="font-size:0.84rem;color:var(--muted);">Six free IDM alternatives tested for speed, open-source licensing, video support, and Windows compatibility.</p><a class="btn btn-outline btn-sm" href="top-6-free-alternatives-to-idm-internet-download-manager-for-windows-in-2027.html">Read Guide →</a></article><article class="guide-card"><h3><a href="top-5-best-shipping-software-for-small-ecommerce-businesses.html" style="color:var(--text);">Top 5 Best Shipping Software for Small Ecommerce Businesses</a></h3><p style="font-size:0.84rem;color:var(--muted);">ShipStation, Shippo, EasyShip, Pirate Ship, and AfterShip tested for small ecommerce: find the right multi-carrier shipping tool.</p><a class="btn btn-outline btn-sm" href="top-5-best-shipping-software-for-small-ecommerce-businesses.html">Read Guide →</a></article><article class="guide-card"><h3><a href="best-online-course-creation-software-for-teachers-8-tools-tested-ranked.html" style="color:var(--text);">Best Online Course Creation Software for Teachers: 8 Tools Tested &amp; Ranked</a></h3><p style="font-size:0.84rem;color:var(--muted);">A practical, tested comparison of the top online course creation tools for teachers, ranked by use case.</p><a class="btn btn-outline btn-sm" href="best-online-course-creation-software-for-teachers-8-tools-tested-ranked.html">Read Guide →</a></article></div>
 </section>
   </main>
   <button class="back-top" id="backTopBtn" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="Back to top" aria-label="Back to top">↑</button>
@@ -268,7 +278,7 @@
     </div>
     <div class="footer-bottom">
       <span>&copy; 2026 Fetchr</span>
-      <span id="serverClock" data-server-ts="2026-12-14T08:56:35Z">Server Time: 2026-12-14 08:56:35 UTC</span>
+      <span id="serverClock" data-server-ts="2026-12-14T10:16:10Z">Server Time: 2026-12-14 10:16:10 UTC</span>
       <span>Fast, safe downloads &amp; verified software discovery</span>
     </div>
   </footer>
