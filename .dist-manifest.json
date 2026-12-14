@@ -1,0 +1,22 @@
+{
+  "version": "0.1.0",
+  "artifacts": {
+    "windows": {
+      "size": 56656818,
+      "mtime": 1796642063,
+      "sha256": "c68e9bb3a4af9cbcfdd372e3e5000ab53e3197375e3ff9dd108a7d369d7976b8"
+    },
+    "android": {
+      "size": 81047632,
+      "mtime": 1796374683,
+      "sha256": "001323372a58f2c3933b6c41ed67937cc8a23d3ee9150a66ed1ba01103dd2593"
+    },
+    "web": {
+      "version": "0.1.0",
+      "build_number": "1",
+      "index_size": 4629,
+      "main_js_size": 8570135,
+      "index_sha256": "17392d84612fc7b1510f2233643198cf1f37c61e072b100813a6d8064fb89a70"
+    }
+  }
+}

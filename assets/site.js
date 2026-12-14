@@ -5,6 +5,12 @@
       document.documentElement.setAttribute('data-theme', saved);
     }
   } catch {}
+  if (window.location && /^https?:/i.test(window.location.protocol) && /\/index\.html$/i.test(window.location.pathname)) {
+    try {
+      const clean = window.location.pathname.replace(/\/index\.html$/i, '/') + window.location.search + window.location.hash;
+      window.history.replaceState(null, '', clean);
+    } catch {}
+  }
 })();
 
 function toggleTheme() {
@@ -71,14 +77,63 @@ function _renderAd(elId, ad) {
     + '<a class="btn btn-primary btn-sm" href="' + _escAd(ad.click_url || '#') + '" target="_blank" rel="noopener noreferrer sponsored">Learn More →</a></div>';
 }
 
+function _isWebsiteAd(ad) {
+  if (!ad || (ad.status && ad.status !== 'active')) return false;
+  const p = String(ad.platform || 'all').toLowerCase();
+  return p === 'all' || p === 'website' || p === 'web';
+}
+
+function _websiteAdScore(ad) {
+  const p = String(ad.platform || 'all').toLowerCase();
+  const platWeight = p === 'website' ? 200 : (p === 'web' ? 100 : 0);
+  return platWeight + (Number(ad.priority) || 0);
+}
+
+function _renderFloatingAd(ad) {
+  if (!ad || document.getElementById('siteFloatingAd')) return;
+  try { if (sessionStorage.getItem('fetchr_hide_float_' + ad.id) === '1') return; } catch {}
+  const box = document.createElement('aside');
+  box.id = 'siteFloatingAd';
+  box.className = 'floating-ad';
+  box.setAttribute('aria-label', 'Sponsored');
+  if (ad.html_content && ad.html_content.trim()) {
+    box.innerHTML = '<div style="flex:1;min-width:0;">' + ad.html_content + '</div><button type="button" class="floating-ad-close" aria-label="Dismiss">×</button>';
+  } else {
+    box.innerHTML = '<div style="flex:1;min-width:0;"><div style="display:flex;align-items:center;gap:6px;margin-bottom:2px;"><span class="ad-pill">Sponsored</span><strong style="font-size:0.86rem;">'
+      + _escAd(ad.title || 'Featured') + '</strong></div><div style="font-size:0.78rem;color:var(--muted);">'
+      + _escAd(ad.description || '') + '</div></div>'
+      + '<a class="btn btn-primary btn-sm" href="' + _escAd(ad.click_url || '#') + '" target="_blank" rel="noopener noreferrer sponsored">Open</a>'
+      + '<button type="button" class="floating-ad-close" aria-label="Dismiss">×</button>';
+  }
+  const closeBtn = box.querySelector('.floating-ad-close');
+  if (closeBtn) {
+    closeBtn.onclick = () => {
+      box.remove();
+      try { sessionStorage.setItem('fetchr_hide_float_' + ad.id, '1'); } catch {}
+    };
+  }
+  document.body.appendChild(box);
+}
+
 function loadPageAds(adsPath) {
-  if (!document.getElementById('siteTopAd') && !document.getElementById('siteBottomAd')) return;
+  const topEl = document.getElementById('siteTopAd');
+  const botEl = document.getElementById('siteBottomAd');
+  if (!topEl && !botEl) return;
   fetch(adsPath).then(r => r.json()).then(ads => {
     if (!Array.isArray(ads) || !ads.length) return;
-    const topAd = ads.find(a => a.type === 'leaderboard') || ads[0];
-    const botAd = ads.find(a => a.type === 'banner' || a.type === 'inline') || ads[0];
-    _renderAd('siteTopAd', topAd);
-    _renderAd('siteBottomAd', botAd);
+    const eligible = ads.filter(_isWebsiteAd).sort((a, b) => _websiteAdScore(b) - _websiteAdScore(a));
+    if (!eligible.length) return;
+    const topAd = eligible.find(a => a.type === 'leaderboard')
+      || eligible.find(a => a.type === 'inline' || a.type === 'banner')
+      || eligible[0];
+    const botAd = eligible.find(a => (a.type === 'banner' || a.type === 'inline') && a.id !== (topAd && topAd.id))
+      || eligible.find(a => a.id !== (topAd && topAd.id))
+      || eligible.find(a => a.type === 'banner' || a.type === 'inline')
+      || topAd;
+    if (topEl && !topEl.dataset.locked) _renderAd('siteTopAd', topAd);
+    if (botEl && !botEl.dataset.locked) _renderAd('siteBottomAd', botAd);
+    const floatAd = eligible.find(a => a.type === 'floating');
+    if (floatAd) _renderFloatingAd(floatAd);
   }).catch(() => {});
 }
 
@@ -106,6 +161,20 @@ document.addEventListener('DOMContentLoaded', () => {
       osCard.classList.add('recommended-os');
       const slot = osCard.querySelector('.os-rec-slot');
       if (slot) slot.innerHTML = '<span class="badge badge-oss">Recommended for your device</span>';
+    }
+  }
+  const clk = document.getElementById('serverClock');
+  if (clk && clk.dataset.serverTs) {
+    const baseMs = Date.parse(clk.dataset.serverTs);
+    if (!Number.isNaN(baseMs)) {
+      const startedAt = Date.now();
+      const renderClock = () => {
+        const now = new Date(baseMs + (Date.now() - startedAt));
+        const iso = now.toISOString().replace('T', ' ').slice(0, 19);
+        clk.textContent = 'Server Time: ' + iso + ' UTC';
+      };
+      renderClock();
+      setInterval(renderClock, 1000);
     }
   }
 });

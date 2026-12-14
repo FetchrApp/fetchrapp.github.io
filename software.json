@@ -18,6 +18,7 @@
     "seo_title": "vphone-windows: Run a Virtual iPhone in a Window on Windows",
     "seo_description": "Download vphone-windows, an open-source utility that runs a full virtual iPhone in a window on Windows 10/11 x64 with a Vulkan GPU.",
     "keywords": "vphone-windows, virtual iPhone, Windows, iOS, QEMU, Vulkan, open-source, download",
+    "internal_links": [],
     "verified": 1,
     "status": "published"
   },
@@ -40,6 +41,7 @@
     "seo_title": "Cursor - AI Code Editor",
     "seo_description": "Cursor is an AI code editor. Visit cursor.com for details.",
     "keywords": "Cursor, AI code editor, IDE, Antigravity alternative",
+    "internal_links": [],
     "verified": 1,
     "status": "published"
   },
@@ -62,6 +64,7 @@
     "seo_title": "WindsurfAPI: Turn Windsurf AI Models into Compatible APIs",
     "seo_description": "WindsurfAPI turns Windsurf/Devin's 100+ AI models into OpenAI-, Anthropic- & Gemini-compatible APIs as a zero-dependency self-hosted reverse proxy.",
     "keywords": "WindsurfAPI, AI models, reverse proxy, OpenAI-compatible, Anthropic-compatible, Gemini-compatible",
+    "internal_links": [],
     "verified": 1,
     "status": "published"
   },
@@ -84,6 +87,7 @@
     "seo_title": "Updated ZBrush \u2014 Digital sculpting and 3D modeling tool",
     "seo_description": "A powerful tool for digital sculpting, modeling, and texturing. Available for Windows. Pricing: Paid.",
     "keywords": "Updated ZBrush, Updated ZBrush review, Updated ZBrush download, 3D sculpting, digital painting, modeling, paid 3d sculpting, digital painting, modeling",
+    "internal_links": [],
     "verified": 0,
     "status": "published"
   },
@@ -106,6 +110,7 @@
     "seo_title": "Cinema 4D \u2014 3D motion graphics and visualization software",
     "seo_description": "A 3D modeling, animation, and rendering application known for motion graphics. Available for Windows, macOS. Pricing: Paid.",
     "keywords": "Cinema 4D, Cinema 4D review, Cinema 4D download, 3D motion graphics, animation, rendering, paid 3d motion graphics, animation, rendering",
+    "internal_links": [],
     "verified": 1,
     "status": "published"
   },
@@ -128,6 +133,7 @@
     "seo_title": "Autodesk 3ds Max \u2014 Blender Alternative (Paid)",
     "seo_description": "A professional 3D creation tool for modeling, texturing, rigging, animation, and rendering. Available for Windows. Pricing: Paid.",
     "keywords": "Autodesk 3ds Max, Blender alternative, Autodesk 3ds Max review, Autodesk 3ds Max download, 3D modeling, texturing, animation, rendering, paid 3d modeling, texturing, animation, rendering, alternatives to Blender",
+    "internal_links": [],
     "verified": 0,
     "status": "published"
   },
@@ -150,6 +156,7 @@
     "seo_title": "Autodesk Maya \u2014 Industry-standard 3D animation and rigging",
     "seo_description": "A professional 3D modeling, animation, simulation, and rendering application. Available for Windows, macOS. Pricing: Paid.",
     "keywords": "Autodesk Maya, Autodesk Maya review, Autodesk Maya download, 3D animation, modeling, rigging, simulation, paid 3d animation, modeling, rigging, simulation",
+    "internal_links": [],
     "verified": 0,
     "status": "published"
   },
@@ -172,6 +179,7 @@
     "seo_title": "Blender \u2014 Open-source 3D creation suite (Open Source)",
     "seo_description": "A free, open-source 3D suite for modeling, animation, rendering, and more. Available for Windows, macOS, Linux. Pricing: Open Source.",
     "keywords": "Blender, Blender review, Blender download, 3D modeling, animation, rendering, open source 3d modeling, animation, rendering",
+    "internal_links": [],
     "verified": 0,
     "status": "published"
   },
@@ -194,6 +202,7 @@
     "seo_title": "Audacity Audio Editor - Open Source Recording and Exporting",
     "seo_description": "Download Audacity, an open-source audio editor for recording, editing, and exporting sound. Start with the official getting-started guide.",
     "keywords": "Audacity, audio editor, open-source audio software, cross-platform audio tool, recording and editing software, Audacity manual, free audio editor, audio editing tool",
+    "internal_links": [],
     "verified": 1,
     "status": "published"
   }
