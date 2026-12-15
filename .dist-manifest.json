@@ -2,14 +2,14 @@
   "version": "0.1.0",
   "artifacts": {
     "windows": {
-      "size": 56656818,
-      "mtime": 1796642063,
-      "sha256": "c68e9bb3a4af9cbcfdd372e3e5000ab53e3197375e3ff9dd108a7d369d7976b8"
+      "size": 51821350,
+      "mtime": 1797341797,
+      "sha256": "d0959ca22120b9e4f7cebf6457f0d7fa54aed14fa41149f228c7f8261d44b66f"
     },
     "android": {
-      "size": 81047632,
-      "mtime": 1796374683,
-      "sha256": "001323372a58f2c3933b6c41ed67937cc8a23d3ee9150a66ed1ba01103dd2593"
+      "size": 39805428,
+      "mtime": 1797342222,
+      "sha256": "f23667e25292042159ba202087f2e73b501815f04f34e232ce48123d793c0ea5"
     },
     "web": {
       "version": "0.1.0",
