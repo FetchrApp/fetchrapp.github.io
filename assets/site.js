@@ -206,8 +206,13 @@ function openGlobalSearch() {
     Promise.all([
       fetch(rp + 'software.json').then(r => r.json()).catch(() => []),
       fetch(rp + 'articles.json').then(r => r.json()).catch(() => []),
-    ]).then(([sw, art]) => {
-      window.__gsearchCache = { sw: Array.isArray(sw) ? sw : [], art: Array.isArray(art) ? art : [] };
+      fetch(rp + 'deals.json').then(r => r.json()).catch(() => []),
+    ]).then(([sw, art, deals]) => {
+      window.__gsearchCache = {
+        sw: Array.isArray(sw) ? sw : [],
+        art: Array.isArray(art) ? art : [],
+        deals: Array.isArray(deals) ? deals : [],
+      };
       runGlobalSearch();
     });
   }
@@ -232,6 +237,10 @@ function runGlobalSearch() {
   data.sw.forEach(s => {
     const hay = (s.name + ' ' + (s.tagline || '') + ' ' + (s.category || '') + ' ' + (s.alternative_to || '')).toLowerCase();
     if (!q || hay.includes(q)) hits.push({ kind: 'Software', title: s.name, sub: (s.category || 'Utilities') + ' • ' + (s.license_type || 'free').toUpperCase(), href: rp + 'software/' + encodeURIComponent(s.slug) + '.html' });
+  });
+  (data.deals || []).forEach(d => {
+    const hay = (d.title + ' ' + (d.merchant_name || '') + ' ' + (d.code || '') + ' ' + (d.category_name || '')).toLowerCase();
+    if (!q || hay.includes(q)) hits.push({ kind: 'Deal', title: d.title, sub: (d.merchant_name || 'Offer') + (d.code ? ' • Code: ' + d.code : ''), href: rp + 'deals.html' });
   });
   if (!hits.length) {
     box.innerHTML = '<div style="color:var(--muted);font-size:0.86rem;padding:8px;">No matching software or guides found.</div>';
