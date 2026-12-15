@@ -535,13 +535,16 @@ footer { background: var(--surface); border-top: 1px solid var(--border); margin
 }
 .deals-carousel-btn:hover { border-color: var(--primary-l); }
 .deals-carousel-viewport { overflow: hidden; border-radius: 14px; }
-.deals-carousel-track { display: flex; transition: transform .38s cubic-bezier(.22,.61,.36,1); }
-.deals-carousel-slide {
-  min-width: 100%; background: var(--card); border: 1px solid var(--border); border-radius: 14px;
-  padding: 16px 18px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px;
+.deals-carousel-track { display: flex; gap: 14px; transition: transform .38s cubic-bezier(.22,.61,.36,1); }
+.deals-carousel-card {
+  flex: 0 0 calc((100% - 28px) / 3);
+  background: var(--card); border: 1px solid var(--border); border-radius: 14px;
+  padding: 15px 16px; display: flex; flex-direction: column; gap: 10px;
+  transition: transform .15s, border-color .15s, box-shadow .15s;
 }
-.deals-carousel-left { display: flex; align-items: center; gap: 14px; flex: 1; min-width: 240px; }
-.deals-carousel-right { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.deals-carousel-card:hover { transform: translateY(-2px); border-color: var(--primary-l); box-shadow: var(--shadow); }
+@media (max-width: 960px) { .deals-carousel-card { flex: 0 0 calc((100% - 14px) / 2); } }
+@media (max-width: 640px) { .deals-carousel-card { flex: 0 0 100%; } }
 .deals-carousel-dots { display: flex; justify-content: center; gap: 6px; margin-top: 10px; }
 .deals-carousel-dot {
   width: 8px; height: 8px; border-radius: 999px; border: none; padding: 0;
