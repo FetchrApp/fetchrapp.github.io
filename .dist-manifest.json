@@ -1,17 +1,4 @@
 {
   "version": "0.1.1",
-  "artifacts": {
-    "windows": {
-      "size": 51821350,
-      "mtime": 1797341797,
-      "sha256": "d0959ca22120b9e4f7cebf6457f0d7fa54aed14fa41149f228c7f8261d44b66f"
-    },
-    "web": {
-      "version": "0.1.1",
-      "build_number": "1",
-      "index_size": 4613,
-      "main_js_size": 8570329,
-      "index_sha256": "d05eb3f9f00b6f1c70843e345b4fe80a1fd4831415d7b2fc80a37ea5cb61d0fb"
-    }
-  }
+  "artifacts": {}
 }
