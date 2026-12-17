@@ -1,4 +1,15 @@
 {
-  "version": "0.1.1",
-  "artifacts": {}
+  "version": "0.1.2",
+  "artifacts": {
+    "windows": {
+      "size": 51853551,
+      "mtime": 1797504623,
+      "sha256": "f3107a9787d3eaed8f67faeec84e58dc04aced38b3515efc2ef5e908ddfeb5c2"
+    },
+    "android": {
+      "size": 39855705,
+      "mtime": 1797506827,
+      "sha256": "3dc73fdc5c72eb0b8569e9e5acd7f4d3b504434f5ba1926255ae8f7fcb475fdb"
+    }
+  }
 }

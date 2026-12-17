@@ -1,7 +1,7 @@
 {
-  "version": "0.1.1",
-  "tag_name": "v0.1.1",
-  "name": "Fetchr 0.1.1",
-  "body": "## Fetchr v0.1.1\n- Performance improvements, UI/UX polish, and bug fixes.",
+  "version": "0.1.2",
+  "tag_name": "v0.1.2",
+  "name": "Fetchr 0.1.2",
+  "body": "## Fetchr v0.1.2\n\n### Builds & Platforms\n- Windows Installer / App (49.5 MB)\n- Android APK (38.0 MB)\n\n### Highlights\n- Updated core Fetchr app modules (3 recent file(s) across downloader, UI, and player).",
   "html_url": "https://fetchrapp.github.io/"
 }

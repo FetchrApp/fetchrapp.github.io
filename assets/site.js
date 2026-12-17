@@ -63,11 +63,29 @@ function _escAd(s) {
   return String(s || '').replace(/[&<>"]/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[m]));
 }
 
+function _normalizeAdAnchors(root, fallbackTitle) {
+  if (!root) return;
+  root.querySelectorAll('a').forEach(a => {
+    const txt = (a.textContent || '').replace(/\s+/g, ' ').trim();
+    if (!txt) {
+      const img = a.querySelector('img[alt]');
+      const label = (img && img.getAttribute('alt') || fallbackTitle || 'Sponsored Offer').trim();
+      if (!a.getAttribute('aria-label')) a.setAttribute('aria-label', label);
+      if (!a.getAttribute('title')) a.setAttribute('title', label);
+      const span = document.createElement('span');
+      span.className = 'sr-only';
+      span.textContent = label;
+      a.appendChild(span);
+    }
+  });
+}
+
 function _renderAd(elId, ad) {
   const el = document.getElementById(elId);
   if (!el || !ad) return;
   if (ad.html_content && ad.html_content.trim()) {
     el.innerHTML = '<div class="ad-slot"><span class="ad-pill">Sponsored</span><div class="ad-slot-html">' + ad.html_content + '</div></div>';
+    _normalizeAdAnchors(el, ad.title || 'Sponsored Offer');
     return;
   }
   const img = ad.image_url ? '<img src="' + _escAd(ad.image_url) + '" alt="" loading="lazy" style="width:52px;height:52px;object-fit:cover;border-radius:10px;margin:0;" onerror="this.style.display=\'none\'">' : '';
@@ -206,12 +224,10 @@ function openGlobalSearch() {
     Promise.all([
       fetch(rp + 'software.json').then(r => r.json()).catch(() => []),
       fetch(rp + 'articles.json').then(r => r.json()).catch(() => []),
-      fetch(rp + 'deals.json').then(r => r.json()).catch(() => []),
-    ]).then(([sw, art, deals]) => {
+    ]).then(([sw, art]) => {
       window.__gsearchCache = {
         sw: Array.isArray(sw) ? sw : [],
         art: Array.isArray(art) ? art : [],
-        deals: Array.isArray(deals) ? deals : [],
       };
       runGlobalSearch();
     });
