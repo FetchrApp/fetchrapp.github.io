@@ -197,7 +197,7 @@
     "ad_placements": [
       {
         "position": "after_item_2",
-        "ad_id": "auto",
+        "ad_id": "525ced68-86f4-4f24-9d5d-f6410431df44",
         "custom_html": ""
       }
     ],
@@ -232,8 +232,9 @@
     "seo_description": "Compare the top AI agent frameworks and platforms of 2026, from LangChain and OpenAI Agents SDK to managed cloud services like Amazon Bedrock.",
     "keywords": "AI agents, agent framework, LLM agents, multi-agent framework, OpenAI Agents SDK, CrewAI, LangChain, AutoGen, Google ADK, Amazon Bedrock Agents",
     "cover_image": "assets/covers/top-15-ai-agents-2026-best-frameworks-platforms.png",
+    "deal_id": "",
     "created_at": "2026-12-17T14:42:51",
-    "updated_at": "2026-12-17T14:44:46"
+    "updated_at": "2026-12-18T10:44:03"
   },
   {
     "id": "db0f2aa1-12fe-4517-ba23-ff3c6b093cea",
@@ -297,6 +298,7 @@
     "seo_description": "Find the best discounted WordPress eCommerce themes. Compare top marketplaces, pricing, ratings, and picks for your store in 2026.",
     "keywords": "discounted WordPress eCommerce themes, WordPress eCommerce theme, ThemeForest, cheap WordPress themes, ecommerce WordPress themes, theme marketplace discounts, buy WordPress theme",
     "cover_image": "assets/covers/top-discounted-wordpress-ecommerce-themes-ranked-compared.png",
+    "deal_id": "",
     "created_at": "2026-12-17T12:57:28",
     "updated_at": "2026-12-17T12:59:27"
   },
@@ -422,6 +424,7 @@
     "seo_description": "Compare the best ecommerce shipping solutions: ShipStation, Shippo, EasyShip, ShipHawk, and 17TRACK. Find the right multi-carrier or tracking tool.",
     "keywords": "ecommerce shipping solutions, multi-carrier shipping software, best shipping tools, ShipStation, Shippo, EasyShip, ShipHawk, 17TRACK, shipping rate comparison, ecommerce order tracking",
     "cover_image": "assets/covers/top-5-ecommerce-shipping-solutions-shipstation-shippo-easyship-shiphawk-and-17track.png",
+    "deal_id": "",
     "created_at": "2026-12-17T12:43:32",
     "updated_at": "2026-12-17T12:43:32"
   },
@@ -547,6 +550,7 @@
     "seo_description": "Looking for Bandicam alternatives? Compare OBS Studio, ShareX, CamStudio, Camtasia, and ScreenPal for free, paid, and cross-platform screen recording.",
     "keywords": "Bandicam alternatives, screen recording software, OBS Studio, ShareX, CamStudio, Camtasia, ScreenPal, free screen recorder, open source screen recording, screen recording comparison",
     "cover_image": "assets/covers/best-bandicam-alternatives-for-screen-recording-5-tested-tools-compared.png",
+    "deal_id": "",
     "created_at": "2026-12-17T11:36:56",
     "updated_at": "2026-12-17T12:29:14"
   },
@@ -657,6 +661,7 @@
     "seo_description": "Compare Syncthing, ADB, LocalSend, and KDE Connect to back up an Android phone locally without cloud storage. Learn workflows and trade-offs.",
     "keywords": "android backup, local backup, without cloud, syncthing, adb, localsend, kde connect, android file transfer, offline backup",
     "cover_image": "assets/covers/how-to-back-up-your-android-phone-locally-without-using-cloud-storage-4-tools-compared.png",
+    "deal_id": "",
     "created_at": "2026-12-14T10:48:21",
     "updated_at": "2026-12-14T10:49:53"
   },
@@ -752,6 +757,7 @@
     "seo_description": "Compare cloud storage pricing: monthly subscriptions vs lifetime plans for pCloud, Google Drive, and OneDrive. See TCO, tiers, team fit, and free options.",
     "keywords": "cloud storage pricing, monthly subscriptions vs lifetime plans, pCloud, Google Drive, OneDrive, total cost of ownership, lifetime plans, subscription tiers, team collaboration, free cloud storage",
     "cover_image": "assets/covers/cloud-storage-pricing-breakdown-monthly-subscriptions-vs-lifetime-plans.png",
+    "deal_id": "",
     "created_at": "2026-12-14T10:30:40",
     "updated_at": "2026-12-14T11:05:37"
   },
@@ -898,6 +904,7 @@
     "seo_description": "Best free alternatives to IDM for Windows in 2027: FDM, JDownloader 2, Xtreme Download Manager, Motrix, Fetchr, and Aria2, with feature comparisons.",
     "keywords": "IDM alternatives, free download manager, Internet Download Manager replacement, open-source download manager, Windows download manager, JDownloader alternative, Free Download Manager, Xtreme Download Manager, aria2, Motrix",
     "cover_image": "assets/covers/top-6-free-alternatives-to-idm-internet-download-manager-for-windows-in-2027.png",
+    "deal_id": "",
     "created_at": "2026-12-14T10:10:06",
     "updated_at": "2026-12-14T10:12:36"
   },
@@ -1023,6 +1030,7 @@
     "seo_description": "Compare the best shipping software for small ecommerce: ShipStation, Shippo, EasyShip, Pirate Ship, and AfterShip. Find the right multi-carrier tool.",
     "keywords": "best shipping software, small ecommerce shipping, multi-carrier shipping software, shipping label software, ecommerce shipping comparison, ShipStation vs Shippo, EasyShip vs Pirate Ship",
     "cover_image": "assets/covers/top-5-best-shipping-software-for-small-ecommerce-businesses.png",
+    "deal_id": "",
     "created_at": "2026-12-13T09:54:44",
     "updated_at": "2026-12-14T08:35:16"
   },
@@ -1193,6 +1201,7 @@
     "seo_description": "Compare the best online course creation software for teachers, including Teachable, Thinkific, Kajabi, Podia, Moodle, Canvas, Udemy, and Coursera.",
     "keywords": "online course creation software, best course creation tools, Teachable vs Thinkific, Kajabi alternatives, Moodle vs Canvas, teacher course platform, sell courses online, LMS comparison",
     "cover_image": "assets/covers/best-online-course-creation-software-for-teachers-8-tools-tested-ranked.png",
+    "deal_id": "",
     "created_at": "2026-12-13T09:13:46",
     "updated_at": "2026-12-14T08:36:24"
   },
@@ -1318,6 +1327,7 @@
     "seo_description": "Compare the best offline Android apps that work without internet: Kiwix, OsmAnd, VLC, Termux, and NewPipe. Free, open-source tools.",
     "keywords": "offline Android apps, Kiwix, OsmAnd, VLC for Android, Termux, NewPipe, offline browser, offline maps, open source Android",
     "cover_image": "assets/covers/best-offline-android-apps-that-work-without-internet-tested-ranked.png",
+    "deal_id": "",
     "created_at": "2026-12-11T12:25:39",
     "updated_at": "2026-12-14T11:05:16"
   },
@@ -1443,6 +1453,7 @@
     "seo_description": "Compare the best Remove.bg alternatives: Photoshop, Canva, Pixelcut, PhotoRoom, and Fotor for background removal, pricing, and platforms.",
     "keywords": "remove.bg alternatives, background removal, remove background tool, ai background remover, remove.bg alternative, background remover online, remove background app, photo background removal",
     "cover_image": "assets/covers/top-5-remove-bg-alternatives-for-background-removal-tested-compared.png",
+    "deal_id": "",
     "created_at": "2026-12-11T11:36:28",
     "updated_at": "2026-12-14T08:50:47"
   },
@@ -1643,6 +1654,7 @@
     "seo_description": "Best free alternatives to popular paid Windows software: LibreOffice, GIMP, Inkscape, 7-Zip, FreeCAD, DaVinci Resolve, SumatraPDF, darktable, Blender.",
     "keywords": "free alternatives, LibreOffice, GIMP, Inkscape, 7-Zip, DaVinci Resolve, darktable, Blender, open source",
     "cover_image": "",
+    "deal_id": "",
     "created_at": "2026-12-11T09:13:10",
     "updated_at": "2026-12-11T09:13:10"
   },
@@ -1798,6 +1810,7 @@
     "seo_description": "Do you need a third-party antivirus if Windows Defender is built in? Compare Bitdefender, Norton, Kaspersky, ESET, McAfee, Avast, and Trend Micro.",
     "keywords": "Windows Defender, third-party antivirus, Bitdefender, Norton, Kaspersky, ESET, Avast, Trend Micro, antivirus comparison, do I need third-party antivirus",
     "cover_image": "assets/covers/windows-defender-vs-third-party-antivirus-do-you-need-both.png",
+    "deal_id": "",
     "created_at": "2026-12-11T08:39:25",
     "updated_at": "2026-12-14T11:06:06"
   },
@@ -1983,6 +1996,7 @@
     "seo_description": "Compare the best Android apps to install on a new phone: Tasker, Termux, Solid Explorer, NewPipe, Signal, Bitwarden, Firefox, Google Assistant, Syncthing.",
     "keywords": "best android apps, android apps for new phone, tasker, termux, solid explorer, newpipe, signal, bitwarden, firefox, syncthing",
     "cover_image": "",
+    "deal_id": "",
     "created_at": "2026-12-09T08:42:50",
     "updated_at": "2026-12-09T08:42:50"
   },
@@ -2168,6 +2182,7 @@
     "seo_description": "Top VPN services for streaming, travel, and privacy: compare NordVPN, ExpressVPN, Surfshark, Proton VPN, Mullvad, CyberGhost, PIA, IPVanish, Windscribe.",
     "keywords": "best VPN, VPN comparison, streaming VPN, privacy VPN, NordVPN, ExpressVPN, Surfshark, Proton VPN, Mullvad",
     "cover_image": "assets/covers/best-vpn-services-for-streaming-travel-and-privacy-tested-ranked.png",
+    "deal_id": "",
     "created_at": "2026-12-09T08:21:51",
     "updated_at": "2026-12-14T11:04:39"
   },
@@ -2293,6 +2308,7 @@
     "seo_description": "Best LastPass alternatives: Bitwarden, 1Password, Dashlane, NordPass, Proton Pass. Compare open source, free, and enterprise password managers.",
     "keywords": "lastpass alternatives, password manager, best password manager, open source password manager, 1password alternative, bitwarden alternative, dashlane alternative, nordpass alternative, proton pass",
     "cover_image": "",
+    "deal_id": "",
     "created_at": "2026-12-08T07:40:22",
     "updated_at": "2026-12-08T07:43:22"
   },
@@ -2418,6 +2434,7 @@
     "seo_description": "Compare the best free AI chatbots: ChatGPT, Claude, Gemini, Copilot, and Perplexity. See the best fit for coding, multimodal, research.",
     "keywords": "best free AI chatbots, ChatGPT vs Claude vs Gemini vs Copilot, free AI chatbot comparison, ChatGPT Claude Gemini Copilot, Perplexity AI, AI chatbot alternatives, free LLM chatbot, chatbot comparison 2026",
     "cover_image": "",
+    "deal_id": "",
     "created_at": "2026-12-08T07:24:18",
     "updated_at": "2026-12-08T07:24:18"
   },
@@ -2513,6 +2530,7 @@
     "seo_description": "Compare pCloud, Google Drive, and Dropbox. We evaluate free tiers, pricing, privacy, sync, and platform support to pick the best cloud storage.",
     "keywords": "cloud storage, pCloud, Google Drive, Dropbox, cloud storage comparison, file sync, cloud storage alternatives, best cloud storage",
     "cover_image": "",
+    "deal_id": "",
     "created_at": "2026-12-07T13:50:10",
     "updated_at": "2026-12-07T13:50:10"
   },
@@ -2623,6 +2641,7 @@
     "seo_description": "Compare the best free video editing software for Windows: DaVinci Resolve, Shotcut, OpenShot, and CapCut \u2014 pricing, platforms, features, and limitations.",
     "keywords": "free video editing software, best video editor for Windows, DaVinci Resolve, Shotcut, OpenShot, CapCut, open source video editor, free video editor",
     "cover_image": "",
+    "deal_id": "",
     "created_at": "2026-12-07T13:31:28",
     "updated_at": "2026-12-07T13:31:28"
   },
@@ -2748,6 +2767,7 @@
     "seo_description": "Compare the best offline AI tools: Ollama, LM Studio, Whisper, GPT4All, LocalAI. Pick the right local-model option for privacy, speed, and features.",
     "keywords": "offline AI tools, local LLM, Ollama, LM Studio, Whisper, GPT4All, LocalAI, offline speech recognition, private AI, run AI models locally",
     "cover_image": "assets/covers/best-ai-tools-that-work-offline-tested-ranked.png",
+    "deal_id": "",
     "created_at": "2026-12-07T13:09:47",
     "updated_at": "2026-12-14T08:53:49"
   },
@@ -2873,6 +2893,7 @@
     "seo_description": "Discover the 5 best new Android apps: Chrome, Google Drive, Outlook, Slack, and Zoom. Compare features, pricing, and fit for your workflow.",
     "keywords": "best new Android apps, Google Chrome, Google Drive, Microsoft Outlook, Slack, Zoom, Android productivity apps, new Android apps 2026",
     "cover_image": "",
+    "deal_id": "",
     "created_at": "2026-12-07T10:53:20",
     "updated_at": "2026-12-07T10:53:20"
   },
@@ -2998,6 +3019,7 @@
     "seo_description": "Compare the best antivirus software 2026: Bitdefender, Norton, Kaspersky, McAfee, ESET. See detection, features, pricing, pros, and cons.",
     "keywords": "best antivirus software 2026, antivirus comparison, top antivirus, Bitdefender review, Norton antivirus, Kaspersky antivirus, McAfee antivirus, ESET antivirus, antivirus buying guide, best antivirus software",
     "cover_image": "assets/covers/best-antivirus-software-2026-top-5-tested-compared.png",
+    "deal_id": "",
     "created_at": "2026-12-07T10:06:53",
     "updated_at": "2026-12-14T09:13:04"
   }
