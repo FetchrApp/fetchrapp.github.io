@@ -96,5 +96,19 @@
     "priority": 5,
     "impressions": 0,
     "clicks": 0
+  },
+  {
+    "id": "0ffe0015-fcfd-4001-b179-300c24b4e308",
+    "title": "InVideo",
+    "description": "",
+    "type": "leaderboard",
+    "platform": "website",
+    "image_url": "",
+    "click_url": "",
+    "html_content": "<!-- admitad.banner: 0u5df50wyy35e0fae10d7b589e8ac4 InVideo WW -->\n<a target=\"_blank\" rel=\"nofollow\" href=\"https://bednari.com/g/0u5df50wyy35e0fae10d7b589e8ac4/?i=4\"><img width=\"300\" height=\"250\" border=\"0\" src=\"https://ad.admitad.com/b/0u5df50wyy35e0fae10d7b589e8ac4/\" alt=\"InVideo WW\"/></a>\n<!-- /admitad.banner -->",
+    "status": "active",
+    "priority": 5,
+    "impressions": 0,
+    "clicks": 0
   }
 ]
