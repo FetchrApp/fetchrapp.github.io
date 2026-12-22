@@ -1,0 +1,62 @@
+{
+  "message": "Support Fetchr's free, open-source development!",
+  "links": [
+    {
+      "id": "github_sponsors",
+      "label": "GitHub Sponsors",
+      "url": ""
+    },
+    {
+      "id": "buymeacoffee",
+      "label": "Buy Me a Coffee",
+      "url": ""
+    },
+    {
+      "id": "kofi",
+      "label": "Ko-fi",
+      "url": ""
+    },
+    {
+      "id": "patreon",
+      "label": "Patreon",
+      "url": ""
+    },
+    {
+      "id": "paypal",
+      "label": "PayPal",
+      "url": ""
+    },
+    {
+      "id": "custom",
+      "label": "Direct Support",
+      "url": ""
+    }
+  ],
+  "crypto": [
+    {
+      "symbol": "BTC",
+      "name": "Bitcoin",
+      "address": ""
+    },
+    {
+      "symbol": "ETH",
+      "name": "Ethereum / ERC-20",
+      "address": ""
+    },
+    {
+      "symbol": "USDT",
+      "name": "Tether (TRC-20 / ERC-20)",
+      "address": ""
+    },
+    {
+      "symbol": "SOL",
+      "name": "Solana",
+      "address": ""
+    }
+  ],
+  "mpesa": {
+    "qr_url": "",
+    "raw_qr_url": "",
+    "label": "Till : 5923653"
+  }
+}

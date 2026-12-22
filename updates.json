@@ -1,7 +1,7 @@
 {
-  "version": "0.1.2",
-  "tag_name": "v0.1.2",
-  "name": "Fetchr 0.1.2",
-  "body": "## Fetchr v0.1.2\n\n### Builds & Platforms\n- Windows Installer / App (49.5 MB)\n- Android APK (38.0 MB)\n\n### Highlights\n- Updated core Fetchr app modules (3 recent file(s) across downloader, UI, and player).\n- Site catalog: 9 verified apps, 23 comparison guides, and 182 active deals & coupons.",
+  "version": "0.1.3",
+  "tag_name": "v0.1.3",
+  "name": "Fetchr 0.1.3",
+  "body": "## Fetchr v0.1.3\n\n### What's Changed\n- Release v0.1.3\n- Release v0.1.2\n\n### Available Packages\n- Windows Installer (49.5 MB)\n- Android APK (38.0 MB)\n\n### App Modules Updated\n- Improvements across 30 app file(s): App, Bug Report, Config, Crash Reports.",
   "html_url": "https://fetchrapp.github.io/"
 }

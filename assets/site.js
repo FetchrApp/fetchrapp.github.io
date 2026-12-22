@@ -88,7 +88,7 @@ function _renderAd(elId, ad) {
     _normalizeAdAnchors(el, ad.title || 'Sponsored Offer');
     return;
   }
-  const img = ad.image_url ? '<img src="' + _escAd(ad.image_url) + '" alt="" loading="lazy" style="width:52px;height:52px;object-fit:cover;border-radius:10px;margin:0;" onerror="this.style.display=\'none\'">' : '';
+  const img = ad.image_url ? '<img src="' + _escAd(ad.image_url) + '" alt="" loading="lazy" style="max-width:72px;max-height:56px;width:auto;height:auto;object-fit:contain;border-radius:10px;margin:0;" onerror="this.style.display=\'none\'">' : '';
   el.innerHTML = '<div class="ad-slot">' + img
     + '<div style="flex:1;min-width:180px;"><div style="display:flex;align-items:center;gap:8px;margin-bottom:3px;"><span class="ad-pill">Sponsored</span><strong>' + _escAd(ad.title || 'Featured') + '</strong></div>'
     + '<div style="color:var(--muted);font-size:0.86rem;">' + _escAd(ad.description || '') + '</div></div>'
@@ -138,9 +138,17 @@ function loadPageAds(adsPath) {
   const botEl = document.getElementById('siteBottomAd');
   if (!topEl && !botEl) return;
   fetch(adsPath).then(r => r.json()).then(ads => {
-    if (!Array.isArray(ads) || !ads.length) return;
+    if (!Array.isArray(ads) || !ads.length) {
+      if (topEl) topEl.style.display = 'none';
+      if (botEl) botEl.style.display = 'none';
+      return;
+    }
     const eligible = ads.filter(_isWebsiteAd).sort((a, b) => _websiteAdScore(b) - _websiteAdScore(a));
-    if (!eligible.length) return;
+    if (!eligible.length) {
+      if (topEl) topEl.style.display = 'none';
+      if (botEl) botEl.style.display = 'none';
+      return;
+    }
     const topAd = eligible.find(a => a.type === 'leaderboard')
       || eligible.find(a => a.type === 'inline' || a.type === 'banner')
       || eligible[0];
@@ -195,7 +203,138 @@ document.addEventListener('DOMContentLoaded', () => {
       setInterval(renderClock, 1000);
     }
   }
+  initLiveReleaseTracker();
 });
+
+function _formatReleaseAge(days) {
+  if (days < 1) return 'Today';
+  const d = Math.floor(days);
+  return d === 1 ? '1d ago' : d + 'd ago';
+}
+
+function _applyReleaseNewBadge(publishedAtIso, tagName, windowDays) {
+  const daysLimit = windowDays || 10;
+  if (!publishedAtIso) return;
+  const pubMs = Date.parse(publishedAtIso);
+  if (Number.isNaN(pubMs)) return;
+  const ageDays = (Date.now() - pubMs) / 86400000;
+  const isNew = ageDays >= -1 && ageDays <= daysLimit;
+  const label = 'NEW' + (tagName ? ' • ' + tagName : '') + ' (' + _formatReleaseAge(Math.max(0, ageDays)) + ')';
+  document.querySelectorAll('[data-new-release-badge]').forEach(el => {
+    if (isNew) {
+      el.textContent = label;
+      el.style.display = 'inline-flex';
+      el.title = 'Published ' + new Date(pubMs).toLocaleDateString() + ' — shown for ' + daysLimit + ' days after each release';
+    } else {
+      el.style.display = 'none';
+    }
+  });
+  const dateEl = document.getElementById('liveReleaseDate');
+  if (dateEl) {
+    dateEl.textContent = new Date(pubMs).toLocaleDateString(undefined, { year: 'numeric', month: 'short', day: 'numeric' });
+  }
+}
+
+function _applyLiveReleaseData(releases, repoSlug) {
+  if (!Array.isArray(releases) || !releases.length) return;
+  let totalDownloads = 0;
+  const platCounts = { android: 0, windows: 0, macos: 0, linux: 0, ipa: 0 };
+  const latestAssets = {};
+  const latest = releases[0];
+  const latestTag = (latest && (latest.tag_name || latest.name)) || '';
+  const latestPub = (latest && latest.published_at) || '';
+
+  releases.forEach((rel, idx) => {
+    const assets = Array.isArray(rel.assets) ? rel.assets : [];
+    assets.forEach(a => {
+      const n = String(a.name || '').toLowerCase();
+      const cnt = Number(a.download_count) || 0;
+      totalDownloads += cnt;
+      let pk = '';
+      if (n.endsWith('.apk') || n.endsWith('.aab')) pk = 'android';
+      else if (n.endsWith('.exe') || n.endsWith('.msix') || (n.includes('windows') && n.endsWith('.zip'))) pk = 'windows';
+      else if (n.endsWith('.dmg') || (n.includes('macos') && (n.endsWith('.zip') || n.endsWith('.tar.gz')))) pk = 'macos';
+      else if (n.endsWith('.appimage') || n.endsWith('.deb') || (n.includes('linux') && n.endsWith('.tar.gz'))) pk = 'linux';
+      else if (n.endsWith('.ipa')) pk = 'ipa';
+      if (pk) {
+        platCounts[pk] += cnt;
+        if (idx === 0 && !latestAssets[pk] && a.browser_download_url) {
+          latestAssets[pk] = a.browser_download_url;
+        }
+      }
+    });
+  });
+
+  const fmt = n => Number(n || 0).toLocaleString();
+  const dlEl = document.getElementById('liveTotalDownloads');
+  if (dlEl && totalDownloads > 0) dlEl.textContent = fmt(totalDownloads);
+  const homeDlEl = document.getElementById('homeLiveDownloads');
+  if (homeDlEl && totalDownloads > 0) homeDlEl.textContent = fmt(totalDownloads);
+  const verEl = document.getElementById('liveLatestVersion');
+  if (verEl && latestTag) verEl.textContent = latestTag.startsWith('v') ? latestTag : 'v' + latestTag;
+  const relCountEl = document.getElementById('liveReleaseCount');
+  if (relCountEl) relCountEl.textContent = fmt(releases.length);
+  const dlTitle = document.getElementById('downloadsHeading');
+  if (dlTitle && latestTag) {
+    dlTitle.textContent = 'Download Fetchr ' + (latestTag.startsWith('v') ? latestTag : 'v' + latestTag);
+  }
+  const heroPill = document.getElementById('homeHeroVersion');
+  if (heroPill && latestTag) {
+    heroPill.textContent = 'Release ' + (latestTag.startsWith('v') ? latestTag : 'v' + latestTag);
+  }
+  const statusEl = document.getElementById('liveSyncStatus');
+  if (statusEl) {
+    statusEl.textContent = 'Live from GitHub Releases (' + repoSlug + ')';
+  }
+  document.querySelectorAll('[data-dl-platform]').forEach(el => {
+    const pk = el.getAttribute('data-dl-platform');
+    if (pk && platCounts[pk] > 0) {
+      el.textContent = fmt(platCounts[pk]) + ' downloads';
+      el.style.display = 'inline-flex';
+    }
+  });
+  Object.keys(latestAssets).forEach(pk => {
+    const card = document.querySelector('[data-platform="' + pk + '"]');
+    if (!card) return;
+    const btn = card.querySelector('a.btn-primary');
+    if (btn && latestAssets[pk]) {
+      btn.href = latestAssets[pk];
+    }
+  });
+  if (latestPub) _applyReleaseNewBadge(latestPub, latestTag, 10);
+}
+
+function initLiveReleaseTracker() {
+  const host = document.querySelector('[data-gh-releases-repo]');
+  if (!host) return;
+  const repoSlug = (host.getAttribute('data-gh-releases-repo') || '').trim();
+  const fallbackDate = (host.getAttribute('data-release-date') || '').trim();
+  const fallbackVer = (host.getAttribute('data-release-version') || '').trim();
+  if (fallbackDate) {
+    _applyReleaseNewBadge(fallbackDate, fallbackVer ? ('v' + fallbackVer.replace(/^v/i, '')) : '', 10);
+  }
+  if (!repoSlug || repoSlug.indexOf('/') === -1) return;
+
+  const cacheKey = 'fetchr_gh_releases_' + repoSlug;
+  try {
+    const cached = JSON.parse(sessionStorage.getItem(cacheKey) || 'null');
+    if (cached && cached.ts && (Date.now() - cached.ts) < 600000 && Array.isArray(cached.data)) {
+      _applyLiveReleaseData(cached.data, repoSlug);
+      return;
+    }
+  } catch {}
+
+  fetch('https://api.github.com/repos/' + repoSlug + '/releases?per_page=15', {
+    headers: { 'Accept': 'application/vnd.github+json' }
+  }).then(r => {
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    return r.json();
+  }).then(data => {
+    if (!Array.isArray(data) || !data.length) return;
+    try { sessionStorage.setItem(cacheKey, JSON.stringify({ ts: Date.now(), data: data })); } catch {}
+    _applyLiveReleaseData(data, repoSlug);
+  }).catch(() => {});
+}
 
 window.__gsearchCache = null;
 function _getSiteRoot() {
